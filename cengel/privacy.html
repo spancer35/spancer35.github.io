@@ -176,7 +176,7 @@
 
       <section id="en" class="lang">
         <h1>Crosslingo</h1>
-        <p class="subtitle">Privacy Policy · Last updated: November 12, 2026</p>
+        <p class="subtitle">Privacy Policy · Last updated: November 18, 2026</p>
 
         <p>
           This privacy policy explains how <strong>Crosslingo</strong> ("the app"), developed by
@@ -227,6 +227,19 @@
           picked and the app version; there is no free text. We use reports only to fix mistakes
           in the puzzles. They are stored with your cloud save (EU, eur3) and no other player can
           see them.
+        </p>
+
+        <h2>Weekly leaderboard (Cloud Firestore, Cloud Functions)</h2>
+        <p>
+          When you finish a level, the daily puzzle or another round, the app tells our server what
+          you finished (its type, the language you learn, the level or day, stars or words solved),
+          linked to your user ID. The server works out your points and lists you on that week's
+          leaderboard for the language you learn. <strong>Other players can see your leaderboard
+          name and your weekly points.</strong> The name is picked from a word list (for example
+          "Swift Owl 482"); it is never your real name or email, and you can change it on the
+          leaderboard. You can hide yourself in Settings → Gameplay → "Show me on the leaderboard":
+          you keep collecting points, but others no longer see you. Leaderboards start over every
+          Monday. This data is stored with your cloud save (EU, eur3).
         </p>
 
         <h2>Usage statistics (Google Analytics for Firebase)</h2>
@@ -308,9 +321,9 @@
 
         <h2>Notifications</h2>
         <p>
-          If you turn on the daily puzzle reminder, the app schedules notifications locally on
-          your device. No data is sent anywhere to do this, and you can turn the reminder off
-          in Settings at any time.
+          If you turn on the daily puzzle reminder or the reminder for words waiting for review,
+          the app schedules notifications locally on your device. No data is sent anywhere to do
+          this, and you can turn the reminders off in Settings at any time.
         </p>
 
         <h2>Service providers and data transfers</h2>
@@ -335,7 +348,8 @@
 
         <h2>Data retention</h2>
         <p>
-          Your account, cloud save and word reports are kept until you delete your account. Usage statistics are
+          Your account, cloud save, leaderboard entries and word reports are kept until you delete
+          your account; deleting it also removes you from every leaderboard. Usage statistics are
           kept for at most 14 months and crash reports for 90 days.
         </p>
 
@@ -377,7 +391,7 @@
 
       <section id="tr" class="lang">
         <h1>Crosslingo</h1>
-        <p class="subtitle">Gizlilik Politikası · Son güncelleme: 12 Kasım 2026</p>
+        <p class="subtitle">Gizlilik Politikası · Son güncelleme: 18 Kasım 2026</p>
 
         <p>
           Bu gizlilik politikası, Spancer Studios tarafından geliştirilen <strong>Crosslingo</strong>
@@ -431,6 +445,20 @@
           sebep ve uygulama sürümü kaydedilir; serbest metin yazılmaz. Bildirimleri yalnızca
           bulmacalardaki hataları düzeltmek için kullanırız. Bulut kaydınızla aynı yerde (AB, eur3)
           saklanır ve başka kullanıcılar göremez.
+        </p>
+
+        <h2>Haftalık sıralama (Cloud Firestore, Cloud Functions)</h2>
+        <p>
+          Bir bölümü, günlük bulmacayı ya da başka bir turu bitirdiğinizde uygulama neyi
+          bitirdiğinizi (türü, öğrendiğiniz dil, bölüm veya gün, yıldız ya da çözülen kelime sayısı)
+          kullanıcı kimliğinize bağlı olarak sunucumuza bildirir. Sunucu puanınızı hesaplar ve sizi
+          öğrendiğiniz dilin o haftaki sıralamasında listeler. <strong>Diğer oyuncular sıralamadaki
+          adınızı ve haftalık puanınızı görebilir.</strong> Bu ad bir kelime listesinden seçilir
+          (örneğin "Hızlı Baykuş 482"); hiçbir zaman gerçek adınız veya e-postanız değildir ve
+          sıralama ekranından değiştirebilirsiniz. Ayarlar → Oyun → "Sıralamada görün" ile
+          kendinizi gizleyebilirsiniz: puan toplamaya devam edersiniz ama başkaları sizi görmez.
+          Sıralama her pazartesi sıfırlanır. Bu veriler bulut kaydınızla aynı yerde (AB, eur3)
+          saklanır.
         </p>
 
         <h2>Kullanım istatistikleri (Google Analytics for Firebase)</h2>
@@ -515,9 +543,9 @@
 
         <h2>Bildirimler</h2>
         <p>
-          Günlük bulmaca hatırlatıcısını açarsanız uygulama bildirimleri cihazınızda yerel olarak
-          planlar. Bunun için hiçbir yere veri gönderilmez; hatırlatıcıyı Ayarlar'dan istediğiniz
-          zaman kapatabilirsiniz.
+          Günlük bulmaca hatırlatıcısını ya da tekrarı bekleyen kelimelerin hatırlatıcısını
+          açarsanız uygulama bildirimleri cihazınızda yerel olarak planlar. Bunun için hiçbir yere
+          veri gönderilmez; hatırlatıcıları Ayarlar'dan istediğiniz zaman kapatabilirsiniz.
         </p>
 
         <h2>Hizmet sağlayıcılar ve veri aktarımı</h2>
@@ -542,7 +570,8 @@
 
         <h2>Saklama süresi</h2>
         <p>
-          Hesabınız, bulut kaydınız ve hata bildirimleriniz siz hesabınızı silene kadar saklanır. Kullanım istatistikleri
+          Hesabınız, bulut kaydınız, sıralama kayıtlarınız ve hata bildirimleriniz siz hesabınızı
+          silene kadar saklanır; hesabınızı silmek sizi tüm sıralamalardan da kaldırır. Kullanım istatistikleri
           en fazla 14 ay, çökme raporları 90 gün saklanır.
         </p>
 
