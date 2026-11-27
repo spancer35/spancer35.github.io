@@ -294,6 +294,23 @@
 
     count("/get_crosslingo/" + source, "Crosslingo download page", false);
 
+    // Pass the source on to the stores so installs show up per source:
+    // Play Console (UTM referrer) and App Store Connect campaigns (pt + ct).
+    // Empty APPLE_PROVIDER_ID = plain App Store link.
+    const APPLE_PROVIDER_ID = "";
+    let androidUrl = ANDROID_URL;
+    let iosUrl = IOS_URL;
+    if (source !== "direct") {
+      androidUrl += "&referrer=" + encodeURIComponent(
+        "utm_source=" + source + "&utm_medium=link&utm_campaign=" + source);
+      if (APPLE_PROVIDER_ID !== "") {
+        iosUrl = "https://apps.apple.com/app/apple-store/id6822236246?pt=" +
+          APPLE_PROVIDER_ID + "&ct=" + source + "&mt=8";
+      }
+    }
+    document.getElementById("play").href = androidUrl;
+    document.getElementById("ios").href = iosUrl;
+
     function storeVisit(os, how) {
       count("store/" + os + "/" + source, "Store " + how + ": " + os, true);
     }
@@ -304,11 +321,11 @@
     if (!stay && isAndroid) {
       message.textContent = t.redirect;
       storeVisit("android", "redirect");
-      window.location.replace(ANDROID_URL);
+      window.location.replace(androidUrl);
     } else if (!stay && isIOS) {
       message.textContent = t.redirect;
       storeVisit("ios", "redirect");
-      window.location.replace(IOS_URL);
+      window.location.replace(iosUrl);
     } else {
       message.textContent = t.choose;
     }
