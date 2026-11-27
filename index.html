@@ -1,398 +1,479 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spancer Studios</title>
-    <style>
-        /* Genel Sayfa Ayarları */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #f0f0f0;
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-        
-        /* Üst Bilgi (Header) */
-        header {
-            background-color: #1a1a1a;
-            padding: 3rem 0;
-            text-align: center;
-            border-bottom: 4px solid #e67e22;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 3rem;
-            letter-spacing: 3px;
-            color: #ffffff;
-        }
-        header p {
-            color: #aaaaaa;
-            margin-top: 10px;
-            font-size: 1.2rem;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spancer Studios</title>
+  <meta name="description" content="Spancer Studios is an independent game studio from İzmir. We make small mobile games that teach something and stick." />
+  <meta property="og:title" content="Spancer Studios" />
+  <meta property="og:description" content="Small mobile games that teach something and stick." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="assets/crosslingo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-        /* İçerik Konteyneri */
-        .container {
-            max-width: 800px;
-            margin: 3rem auto;
-            padding: 0 20px;
-        }
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --ink: #ededE8;
+      --muted: #8b8b86;
+      --faint: #5f5f59;
+      --line: rgba(237, 237, 232, 0.09);
+      --signal: #ff6a1f;
+      --sans: "Geist", system-ui, sans-serif;
+      --mono: "Geist Mono", ui-monospace, monospace;
+      --pad: clamp(16px, 4vw, 48px);
+    }
 
-        /* Bölüm Tasarımları */
-        .section {
-            background-color: #1e1e1e;
-            padding: 25px;
-            border-radius: 10px;
-            margin-bottom: 2rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-        }
-        h2 {
-            color: #e67e22;
-            border-bottom: 1px solid #333;
-            padding-bottom: 10px;
-            margin-top: 0;
-        }
+    * { box-sizing: border-box; }
 
-        /* Proje Kartı */
-        .project {
-            border-left: 4px solid #e67e22;
-            background-color: #252525;
-            padding: 15px 20px;
-            margin-top: 15px;
-            border-radius: 0 8px 8px 0;
-        }
-        .project h3 {
-            margin-top: 0;
-            color: #ffffff;
-        }
-        .tag {
-            background-color: #333;
-            padding: 3px 8px;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            color: #e67e22;
-            display: inline-block;
-            margin-bottom: 10px;
-        }
+    html { -webkit-text-size-adjust: 100%; }
 
-        /* Alt Bilgi (Footer) */
-        footer {
-            text-align: center;
-            padding: 2rem 0;
-            color: #666;
-            font-size: 0.9rem;
-            background-color: #0a0a0a;
-            margin-top: 3rem;
-        }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
 
+    a { color: inherit; }
 
-        .language-switcher-wrapper {
-            display: flex;
-            justify-content: center;
-            margin-top: 18px;
-        }
+    ::selection { background: var(--signal); color: var(--bg); }
 
-        .language-switcher {
-            display: inline-flex;
-            padding: 4px;
-            border: 1px solid #3a3a3a;
-            border-radius: 999px;
-            background: #151515;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.35);
-        }
+    .mono {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
 
-        .language-button {
-            min-width: 52px;
-            padding: 7px 14px;
-            border: 0;
-            border-radius: 999px;
-            background: transparent;
-            color: #aaaaaa;
-            font: inherit;
-            font-weight: 700;
-            cursor: pointer;
-            transition: 0.2s ease;
-        }
+    /* ---------- top bar ---------- */
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px var(--pad);
+      border-bottom: 1px solid var(--line);
+    }
 
-        .language-button:hover {
-            color: #ffffff;
-        }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 
-        .language-button.active {
-            background: #e67e22;
-            color: #ffffff;
-            box-shadow: 0 2px 6px rgba(230,126,34,0.35);
-        }
+    .brand-mark { width: 10px; height: 10px; background: var(--signal); }
 
-        .language-button:focus-visible {
-            outline: 3px solid rgba(230,126,34,0.35);
-            outline-offset: 2px;
-        }
+    .bar-right { display: flex; align-items: center; gap: 22px; color: var(--muted); }
 
-        .lang {
-            display: none;
-        }
+    #clock { white-space: nowrap; }
 
-        .lang.active {
-            display: block;
-        }
+    .lang-switch { display: flex; gap: 2px; }
 
-        .email-link {
-            color: #e67e22;
-            text-decoration: none;
-        }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      background: none;
+      padding: 6px 8px;
+      color: var(--faint);
+      font: inherit;
+      letter-spacing: inherit;
+      cursor: pointer;
+    }
 
-        .email-link:hover {
-            text-decoration: underline;
-        }
+    .lang-switch button[aria-pressed="true"] { color: var(--ink); }
+    .lang-switch button:focus-visible { outline: 1px solid var(--signal); }
 
-        /* Store buttons */
-        .store-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin: 16px 0 6px;
-        }
-        .store-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 9px 16px;
-            border-radius: 8px;
-            background-color: #e67e22;
-            color: #ffffff;
-            font-weight: 700;
-            text-decoration: none;
-            white-space: nowrap;
-            transition: background-color 0.2s ease;
-        }
-        .store-button:hover {
-            background-color: #cf6d17;
-        }
-        .store-button:focus-visible {
-            outline: 3px solid rgba(230,126,34,0.45);
-            outline-offset: 2px;
-        }
-        .store-button svg {
-            width: 18px;
-            height: 18px;
-            flex-shrink: 0;
-            fill: currentColor;
-        }
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative;
+      min-height: min(78vh, 760px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 64px var(--pad) 56px;
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+    }
 
-        @media (max-width: 600px) {
-            header {
-                padding: 2rem 16px;
-            }
+    #field {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
 
-            header h1 {
-                font-size: 2.15rem;
-            }
+    .hero > *:not(#field) { position: relative; }
 
-            .container {
-                margin: 2rem auto;
-            }
-        }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 28px;
+      margin-bottom: 28px;
+      color: var(--muted);
+    }
 
+    .hero-meta .on::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      margin-right: 8px;
+      vertical-align: 1px;
+      border-radius: 50%;
+      background: var(--signal);
+      animation: pulse 2.4s ease-out infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(255, 106, 31, 0.6); }
+      70%, 100% { box-shadow: 0 0 0 8px rgba(255, 106, 31, 0); }
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 15ch;
+      font-weight: 500;
+      font-size: clamp(42px, 8.4vw, 120px);
+      line-height: 0.96;
+      letter-spacing: -0.045em;
+    }
+
+    h1 em { font-style: normal; color: var(--signal); }
+
+    /* ---------- sections ---------- */
+    section { padding: 72px var(--pad); border-bottom: 1px solid var(--line); }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      margin: 0 0 28px;
+      color: var(--muted);
+    }
+
+    /* ---------- games index ---------- */
+    .games { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+
+    .game {
+      display: grid;
+      grid-template-columns: 56px 72px 1fr auto;
+      gap: 24px;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+      transition: background 0.25s ease;
+    }
+
+    .game:hover { background: rgba(237, 237, 232, 0.025); }
+
+    .game-no { color: var(--faint); align-self: start; padding-top: 6px; }
+
+    .game-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: #151516;
+      object-fit: cover;
+    }
+
+    .game h3 {
+      margin: 0 0 4px;
+      font-weight: 500;
+      font-size: clamp(26px, 3.2vw, 40px);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .game p { margin: 0 0 10px; max-width: 56ch; color: var(--muted); }
+
+    .game-tags { color: var(--faint); }
+    .game-tags .live { color: var(--signal); }
+
+    .stores { display: flex; flex-direction: column; gap: 8px; min-width: 176px; }
+
+    .store {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 11px 14px;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .store:hover, .store:focus-visible { border-color: var(--signal); color: var(--signal); outline: none; }
+
+    .store span:last-child { transition: transform 0.2s ease; }
+    .store:hover span:last-child { transform: translate(2px, -2px); }
+
+    .game-links { margin-top: 10px; color: var(--faint); }
+    .game-links a { text-decoration: none; }
+    .game-links a:hover, .game-links a:focus-visible { color: var(--ink); }
+
+    /* ---------- contact ---------- */
+    .contact p { margin: 0 0 18px; color: var(--muted); max-width: 52ch; }
+
+    .mail {
+      display: inline-block;
+      font-size: clamp(24px, 5.4vw, 72px);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      background: linear-gradient(var(--signal), var(--signal)) 0 100% / 0 2px no-repeat;
+      transition: background-size 0.35s ease, color 0.2s ease;
+    }
+
+    .mail:hover, .mail:focus-visible { background-size: 100% 2px; color: var(--signal); outline: none; }
+
+    /* ---------- footer ---------- */
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 28px var(--pad) 36px;
+      color: var(--faint);
+    }
+
+    /* ---------- small screens ---------- */
+    @media (max-width: 760px) {
+      body { font-size: 16px; }
+      #clock { display: none; }
+      .hero { min-height: 70vh; padding-top: 48px; }
+      section { padding: 56px var(--pad); }
+      .game { grid-template-columns: 56px 1fr; gap: 16px 18px; }
+      .game-no { display: none; }
+      .game-icon { width: 56px; height: 56px; border-radius: 13px; align-self: start; }
+      .stores { grid-column: 1 / -1; flex-direction: row; min-width: 0; }
+      .store { flex: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-meta .on::before { animation: none; }
+      * { transition: none !important; }
+    }
   </style>
 </head>
 
 <body>
+  <header class="bar">
+    <a class="brand mono" href="./" lang="en"><span class="brand-mark"></span>Spancer Studios</a>
+    <div class="bar-right mono">
+      <span id="clock" aria-hidden="true"></span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+      </div>
+    </div>
+  </header>
 
-    <header>
-        <h1>SPANCER STUDIOS</h1>
-        <p id="header-subtitle">Independent Game Development Studio</p>
-
-        <div class="language-switcher-wrapper">
-            <div class="language-switcher" role="group" aria-label="Language selection">
-                <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
-                <button class="language-button" type="button" data-language="tr" aria-pressed="false">TR</button>
-            </div>
-        </div>
-    </header>
-
-    <div class="container">
-
-        <main id="en" class="lang">
-            <div class="section">
-                <h2>About Us</h2>
-                <p>
-                    At Spancer Studios, we are an independent studio focused on creating memorable,
-                    immersive, and high-quality experiences for players. With our passion for coding
-                    and creativity in game design, we bring our ideas to life in digital worlds.
-                </p>
-            </div>
-
-            <div class="section">
-                <h2>Our Games</h2>
-                <div class="project">
-                    <h3>Quiz Fatihi</h3>
-                    <span class="tag">Medieval</span>
-                    <span class="tag">Strategy</span>
-                    <span class="tag">Trivia</span>
-                    <p>
-                        Our new game, which tests your strategic thinking and knowledge in the
-                        challenging atmosphere of the Middle Ages, is currently in development.
-                        Get ready for an adventure that both teaches and delivers the thrill of conquest.
-                    </p>
-                </div>
-                <div class="project">
-                    <h3>Crosslingo</h3>
-                    <span class="tag">Puzzle</span>
-                    <span class="tag">Arrowword</span>
-                    <span class="tag">Language Learning</span>
-                    <p>
-                        A classic arrowword puzzle that teaches you a new language as you play: clues
-                        are in your own language, answers in the one you are learning. Themed chapters,
-                        a daily puzzle and a growing word notebook, all with a magazine feel.
-                    </p>
-                    <div class="store-links">
-                        <a class="store-button" href="https://apps.apple.com/app/id6822236246"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.32-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>App Store</a>
-                        <a class="store-button" href="https://play.google.com/store/apps/details?id=com.spancer.cengel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.6 2.6-11.2 6.4 8.6-9zm3.7-1.6-2.9-1.7-2.8 2.8 2.8 2.8 2.9-1.7c.8-.5.8-1.7 0-2.2zM5.8 1.9 17 8.3l-2.6 2.6-8.6-9z"/></svg>Google Play</a>
-                    </div>
-                    <p>
-                        <a class="email-link" href="cengel/support.html">Support</a> ·
-                        <a class="email-link" href="cengel/privacy.html">Privacy Policy</a> ·
-                        <a class="email-link" href="cengel/delete-account.html">Account Deletion</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <h2>Contact</h2>
-                <p>
-                    You can reach us about our games, collaborations, or simply to say hello:
-                </p>
-                <p>
-                    <strong>Email:</strong>
-                    <a class="email-link" href="mailto:spancerstudios@gmail.com">spancerstudios@gmail.com</a>
-                </p>
-            </div>
-        </main>
-
-        <main id="tr" class="lang">
-            <div class="section">
-                <h2>Hakkımızda</h2>
-                <p>
-                    Spancer Studios olarak oyunculara unutulmaz, sürükleyici ve kaliteli deneyimler
-                    sunmayı hedefleyen bağımsız bir stüdyoyuz. Kodlamaya duyduğumuz tutku ve oyun
-                    tasarımındaki yaratıcılığımızla fikirlerimizi dijital dünyalarda hayata geçiriyoruz.
-                </p>
-            </div>
-
-            <div class="section">
-                <h2>Oyunlarımız</h2>
-                <div class="project">
-                    <h3>Quiz Fatihi</h3>
-                    <span class="tag">Orta Çağ</span>
-                    <span class="tag">Strateji</span>
-                    <span class="tag">Trivia</span>
-                    <p>
-                        Orta Çağ'ın zorlu atmosferinde stratejik zekânı ve bilgi birikimini test eden
-                        yeni oyunumuz yapım aşamasında. Hem öğreten hem de fetih hissini sonuna kadar
-                        yaşatan bu maceraya hazır olun.
-                    </p>
-                </div>
-                <div class="project">
-                    <h3>Crosslingo</h3>
-                    <span class="tag">Bulmaca</span>
-                    <span class="tag">Çengel Bulmaca</span>
-                    <span class="tag">Dil Öğrenme</span>
-                    <p>
-                        Oynadıkça yeni bir dil öğreten klasik çengel bulmaca: ipuçları kendi dilinde,
-                        cevaplar öğrendiğin dilde. Temalı bölümler, günlük bulmaca ve büyüyen bir kelime
-                        defteri, hepsi dergi tadında.
-                    </p>
-                    <div class="store-links">
-                        <a class="store-button" href="https://apps.apple.com/app/id6822236246"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.32-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>App Store</a>
-                        <a class="store-button" href="https://play.google.com/store/apps/details?id=com.spancer.cengel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.6 2.6-11.2 6.4 8.6-9zm3.7-1.6-2.9-1.7-2.8 2.8 2.8 2.8 2.9-1.7c.8-.5.8-1.7 0-2.2zM5.8 1.9 17 8.3l-2.6 2.6-8.6-9z"/></svg>Google Play</a>
-                    </div>
-                    <p>
-                        <a class="email-link" href="cengel/support.html">Destek</a> ·
-                        <a class="email-link" href="cengel/privacy.html">Gizlilik Politikası</a> ·
-                        <a class="email-link" href="cengel/delete-account.html">Hesap Silme</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <h2>İletişim</h2>
-                <p>
-                    Oyunlarımız, iş birlikleri veya yalnızca “merhaba” demek için bize ulaşabilirsiniz:
-                </p>
-                <p>
-                    <strong>E-posta:</strong>
-                    <a class="email-link" href="mailto:spancerstudios@gmail.com">spancerstudios@gmail.com</a>
-                </p>
-            </div>
-        </main>
-
+  <main>
+    <div class="hero">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-meta mono">
+        <span class="on" data-i18n="status">Independent game studio</span>
+        <span>Urla, İzmir — TR</span>
+        <span data-i18n="count">2 games live</span>
+      </div>
+      <h1 data-i18n-html="headline">Small games that <em>teach</em> something and stick.</h1>
     </div>
 
-    <footer>
-        <p id="studio-footer">&copy; 2026 Spancer Studios. All rights reserved.</p>
-    </footer>
+    <section aria-labelledby="games-title">
+      <div class="section-head mono">
+        <h2 id="games-title" class="mono" style="margin:0" data-i18n="games">Games</h2>
+        <span lang="en">iOS · Android</span>
+      </div>
 
-    <script>
-        const studioTitles = {
-            en: "Spancer Studios",
-            tr: "Spancer Studios"
-        };
+      <ul class="games">
+        <li class="game">
+          <span class="game-no mono">01</span>
+          <img class="game-icon" src="assets/crosslingo.png" alt="" width="72" height="72" />
+          <div>
+            <h3>Crosslingo</h3>
+            <p data-i18n="crosslingo">Arrowword puzzles that teach you a language. Clues in your language, answers in the one you're learning.</p>
+            <div class="game-tags mono"><span class="live" data-i18n="live">Live</span> · <span data-i18n="crosslingoTags">Puzzle · Languages</span></div>
+            <div class="game-links mono">
+              <a href="cengel/support.html" data-i18n="support">Support</a> ·
+              <a href="cengel/privacy.html" data-i18n="privacy">Privacy</a> ·
+              <a href="cengel/terms.html" data-i18n="terms">Terms</a> ·
+              <a href="cengel/delete-account.html" data-i18n="deletion">Account deletion</a>
+            </div>
+          </div>
+          <div class="stores mono" lang="en">
+            <a class="store" href="https://apps.apple.com/app/id6822236246"><span>App Store</span><span aria-hidden="true">↗</span></a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.spancer.cengel"><span>Google Play</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
 
-        const studioSubtitles = {
-            en: "Independent Game Development Studio",
-            tr: "Bağımsız Oyun Geliştirme Stüdyosu"
-        };
+        <li class="game">
+          <span class="game-no mono">02</span>
+          <img class="game-icon" src="assets/quiz-fatihi.png" alt="" width="72" height="72" />
+          <div>
+            <h3>Quiz Fatihi</h3>
+            <p data-i18n="quiz">Trivia meets conquest in the Middle Ages. Answer right, take the land, outthink your rivals.</p>
+            <div class="game-tags mono"><span class="live" data-i18n="live">Live</span> · <span data-i18n="quizTags">Trivia · Strategy</span></div>
+          </div>
+          <div class="stores mono" lang="en">
+            <a class="store" href="https://apps.apple.com/tr/app/quiz-fatihi/id6789055288"><span>App Store</span><span aria-hidden="true">↗</span></a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.quizconq.app"><span>Google Play</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-        const studioFooters = {
-            en: "© 2026 Spancer Studios. All rights reserved.",
-            tr: "© 2026 Spancer Studios. Tüm hakları saklıdır."
-        };
+    <section class="contact" aria-labelledby="contact-title">
+      <div class="section-head mono">
+        <h2 id="contact-title" class="mono" style="margin:0" data-i18n="contact">Contact</h2>
+      </div>
+      <p data-i18n="contactText">Collaborations, press, feedback on a puzzle. We read everything.</p>
+      <a class="mail" href="mailto:spancerstudios@gmail.com">spancerstudios@gmail.com</a>
+    </section>
+  </main>
 
-        const studioButtons = document.querySelectorAll(".language-button");
-        const studioSections = document.querySelectorAll(".lang");
-        const studioSwitcher = document.querySelector(".language-switcher");
-        const studioSubtitle = document.getElementById("header-subtitle");
-        const studioFooter = document.getElementById("studio-footer");
+  <footer class="mono">
+    <span lang="en">© 2026 Spancer Studios</span>
+    <span data-i18n="made">Made in İzmir</span>
+  </footer>
 
-        function changeStudioLanguage(language) {
-            const selectedLanguage = language === "tr" ? "tr" : "en";
+  <script>
+    // ---------- language ----------
+    const TEXT = {
+      en: {
+        status: "Independent game studio",
+        count: "2 games live",
+        headline: "Small games that <em>teach</em> something and stick.",
+        games: "Games",
+        live: "Live",
+        crosslingo: "Arrowword puzzles that teach you a language. Clues in your language, answers in the one you're learning.",
+        crosslingoTags: "Puzzle · Languages",
+        quiz: "Trivia meets conquest in the Middle Ages. Answer right, take the land, outthink your rivals.",
+        quizTags: "Trivia · Strategy",
+        support: "Support",
+        privacy: "Privacy",
+        terms: "Terms",
+        deletion: "Account deletion",
+        contact: "Contact",
+        contactText: "Collaborations, press, feedback on a puzzle. We read everything.",
+        made: "Made in İzmir",
+      },
+      tr: {
+        status: "Bağımsız oyun stüdyosu",
+        count: "2 oyun yayında",
+        headline: "Bir şey <em>öğreten</em> ve akılda kalan küçük oyunlar.",
+        games: "Oyunlar",
+        live: "Yayında",
+        crosslingo: "Dil öğreten çengel bulmacalar. İpuçları kendi dilinde, cevaplar öğrendiğin dilde.",
+        crosslingoTags: "Bulmaca · Dil",
+        quiz: "Orta Çağ'da bilgi ve fetih. Doğru bil, toprağı al, rakiplerini alt et.",
+        quizTags: "Bilgi yarışması · Strateji",
+        support: "Destek",
+        privacy: "Gizlilik",
+        terms: "Koşullar",
+        deletion: "Hesap silme",
+        contact: "İletişim",
+        contactText: "İş birlikleri, basın, bir bulmaca hakkında geri bildirim. Hepsini okuyoruz.",
+        made: "İzmir'de yapıldı",
+      },
+    };
 
-            studioSections.forEach((section) => {
-                section.classList.toggle("active", section.id === selectedLanguage);
-            });
+    function setLanguage(lang) {
+      if (!TEXT[lang]) lang = "en";
+      const t = TEXT[lang];
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t[el.dataset.i18n]; });
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => { el.innerHTML = t[el.dataset.i18nHtml]; });
+      document.querySelectorAll(".lang-switch button").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+      });
+      try { localStorage.setItem("spancer-lang", lang); } catch (e) {}
+    }
 
-            studioButtons.forEach((button) => {
-                const isActive = button.dataset.language === selectedLanguage;
-                button.classList.toggle("active", isActive);
-                button.setAttribute("aria-pressed", String(isActive));
-            });
+    document.querySelectorAll(".lang-switch button").forEach((b) => {
+      b.addEventListener("click", () => setLanguage(b.dataset.lang));
+    });
 
-            document.documentElement.lang = selectedLanguage;
-            document.title = studioTitles[selectedLanguage];
-            studioSubtitle.textContent = studioSubtitles[selectedLanguage];
-            studioFooter.textContent = studioFooters[selectedLanguage];
-            studioSwitcher.setAttribute(
-                "aria-label",
-                selectedLanguage === "tr" ? "Dil seçimi" : "Language selection"
-            );
+    let saved = null;
+    try { saved = localStorage.getItem("spancer-lang"); } catch (e) {}
+    setLanguage(saved || ((navigator.language || "en").toLowerCase().startsWith("tr") ? "tr" : "en"));
 
-            localStorage.setItem("spancer-studios-language", selectedLanguage);
-        }
+    // ---------- İzmir clock ----------
+    const clock = document.getElementById("clock");
+    const fmt = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Istanbul", hour: "2-digit", minute: "2-digit", second: "2-digit",
+    });
+    const tick = () => { clock.textContent = "İzmir " + fmt.format(new Date()) + " GMT+3"; };
+    tick();
+    setInterval(tick, 1000);
 
-        studioButtons.forEach((button) => {
-            button.addEventListener("click", () => changeStudioLanguage(button.dataset.language));
-        });
+    // ---------- dot field: dots lean toward the pointer ----------
+    const canvas = document.getElementById("field");
+    const ctx = canvas.getContext("2d");
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const GAP = 26, RADIUS = 170;
+    const FAR = -9999;
+    let dots = [], w = 0, h = 0;
+    let pointer = { x: FAR, y: FAR }, target = { x: FAR, y: FAR };
+    let running = false;
 
-        const savedStudioLanguage = localStorage.getItem("spancer-studios-language");
-        const browserStudioLanguage = navigator.language.toLowerCase().startsWith("tr") ? "tr" : "en";
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = canvas.clientWidth;
+      h = canvas.clientHeight;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      dots = [];
+      for (let y = GAP / 2; y < h; y += GAP) {
+        for (let x = GAP / 2; x < w; x += GAP) dots.push({ x, y });
+      }
+      draw();
+    }
 
-        changeStudioLanguage(savedStudioLanguage || browserStudioLanguage);
-    </script>
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      for (const d of dots) {
+        const dx = pointer.x - d.x, dy = pointer.y - d.y;
+        const dist = Math.hypot(dx, dy);
+        const k = dist < RADIUS ? 1 - dist / RADIUS : 0;
+        // Fainter toward the bottom so the headline stays readable.
+        const fade = 0.25 + 0.75 * (1 - d.y / h);
+        const size = 1.8 + k * 1.6;
+        ctx.fillStyle = k > 0.35
+          ? `rgba(255,106,31,${(0.35 + k * 0.65) * fade})`
+          : `rgba(237,237,232,${(0.13 + k * 0.5) * fade})`;
+        ctx.fillRect(d.x + dx * k * 0.22 - size / 2, d.y + dy * k * 0.22 - size / 2, size, size);
+      }
+    }
 
+    function loop() {
+      pointer.x += (target.x - pointer.x) * 0.14;
+      pointer.y += (target.y - pointer.y) * 0.14;
+      draw();
+      if (Math.abs(target.x - pointer.x) + Math.abs(target.y - pointer.y) > 0.5) {
+        requestAnimationFrame(loop);
+      } else {
+        running = false;
+      }
+    }
+
+    if (!still) {
+      window.addEventListener("pointermove", (e) => {
+        const r = canvas.getBoundingClientRect();
+        target = { x: e.clientX - r.left, y: e.clientY - r.top };
+        if (pointer.x === FAR) pointer = { ...target };
+        if (!running) { running = true; requestAnimationFrame(loop); }
+      }, { passive: true });
+    }
+
+    window.addEventListener("resize", resize);
+    resize();
+  </script>
 </body>
-
 </html>
