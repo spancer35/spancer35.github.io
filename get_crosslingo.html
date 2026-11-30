@@ -7,7 +7,7 @@
   <meta name="description" content="Crosslingo: arrowword puzzles that teach you a language. Get it on Google Play and the App Store." />
   <meta property="og:title" content="Crosslingo" />
   <meta property="og:description" content="Arrowword puzzles that teach you a language." />
-  <meta property="og:image" content="https://spancer35.github.io/cengel/icon.png" />
+  <meta property="og:image" content="https://spancerstudios.com/cengel/icon.png" />
   <link rel="icon" href="cengel/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -275,7 +275,8 @@
       ? "direct"
       : (rawSource.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40) || "other");
     // Only the live site counts (not local copies or previews).
-    const counting = GOATCOUNTER !== "" && location.hostname === "spancer35.github.io";
+    const counting = GOATCOUNTER !== "" &&
+      ["spancerstudios.com", "www.spancerstudios.com", "spancer35.github.io"].includes(location.hostname);
 
     function count(path, title, isEvent) {
       if (!counting) return;
