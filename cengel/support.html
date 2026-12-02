@@ -115,39 +115,21 @@
       margin-bottom: 18px;
     }
 
-    .language-switcher {
-      display: inline-flex;
-      padding: 4px;
+    .language-select {
+      padding: 7px 34px 7px 14px;
       border: 1px solid #d1d5db;
       border-radius: 999px;
-      background: #f3f4f6;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-    }
-
-    .language-button {
-      min-width: 52px;
-      padding: 7px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: #6b7280;
+      background: #f3f4f6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236b7280' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;
+      color: #1f2937;
       font: inherit;
       font-weight: 700;
       cursor: pointer;
-      transition: 0.2s ease;
+      appearance: none;
+      -webkit-appearance: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
 
-    .language-button:hover {
-      color: #1f2937;
-    }
-
-    .language-button.active {
-      background: #2563eb;
-      color: #fff;
-      box-shadow: 0 2px 5px rgba(37, 99, 235, 0.28);
-    }
-
-    .language-button:focus-visible {
+    .language-select:focus-visible {
       outline: 3px solid rgba(37, 99, 235, 0.28);
       outline-offset: 2px;
     }
@@ -167,10 +149,14 @@
 
   <div class="container">
     <div class="language-switcher-wrapper">
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
-        <button class="language-button" type="button" data-language="tr" aria-pressed="false">TR</button>
-      </div>
+              <select id="language-select" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="tr">Türkçe</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="it">Italiano</option>
+        </select>
     </div>
 
     <div class="card">
@@ -241,6 +227,134 @@
         </div>
       </section>
 
+      <section id="de" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Offizielle Support-Seite</p>
+
+        <p>
+          Danke, dass du <strong>Crosslingo</strong> spielst! Wenn du ein Problem hast, Fragen stellen oder
+          Feedback geben möchtest, helfen wir gern.
+        </p>
+
+        <h2>Häufige Themen</h2>
+
+        <ul>
+          <li>Abstürze oder Leistungsprobleme</li>
+          <li>Fragen zum Spiel oder zu den Regeln</li>
+          <li>Falsche oder unklare Hinweise und Antworten</li>
+          <li>Fehlerberichte und technische Probleme</li>
+          <li>Vorschläge für künftige Updates</li>
+        </ul>
+
+        <p>
+          Wenn du ein Problem meldest, nenne bitte dein Gerätemodell und, wenn möglich, das Level oder die
+          Nummer des Tagesrätsels.
+        </p>
+
+        <p><a href="privacy.html">Datenschutzerklärung</a> · <a href="terms.html">Nutzungsbedingungen</a> · <a href="delete-account.html">Kontolöschung</a></p>
+
+        <div class="contact">
+          <strong>Support kontaktieren</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="fr" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Page d'assistance officielle</p>
+
+        <p>
+          Merci de jouer à <strong>Crosslingo</strong> ! Si tu rencontres un problème, as une question ou veux
+          nous faire un retour, nous sommes là pour t'aider.
+        </p>
+
+        <h2>Sujets fréquents</h2>
+
+        <ul>
+          <li>Plantages ou problèmes de performance</li>
+          <li>Questions sur le jeu ou les règles</li>
+          <li>Définitions ou réponses fausses ou peu claires</li>
+          <li>Signalements de bugs et problèmes techniques</li>
+          <li>Suggestions pour les prochaines mises à jour</li>
+        </ul>
+
+        <p>
+          Quand tu signales un problème, indique le modèle de ton appareil et, si possible, le niveau ou le
+          numéro de la grille du jour.
+        </p>
+
+        <p><a href="privacy.html">Politique de confidentialité</a> · <a href="terms.html">Conditions d'utilisation</a> · <a href="delete-account.html">Suppression du compte</a></p>
+
+        <div class="contact">
+          <strong>Contacter l'assistance</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="es" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Página de soporte oficial</p>
+
+        <p>
+          ¡Gracias por jugar a <strong>Crosslingo</strong>! Si tienes algún problema, alguna pregunta o quieres
+          darnos tu opinión, estaremos encantados de ayudarte.
+        </p>
+
+        <h2>Temas frecuentes</h2>
+
+        <ul>
+          <li>Cierres inesperados o problemas de rendimiento</li>
+          <li>Preguntas sobre el juego o las reglas</li>
+          <li>Pistas o respuestas incorrectas o poco claras</li>
+          <li>Informes de errores y problemas técnicos</li>
+          <li>Sugerencias para futuras actualizaciones</li>
+        </ul>
+
+        <p>
+          Al informar de un problema, indica el modelo de tu dispositivo y, si puedes, el nivel o el número del
+          crucigrama diario.
+        </p>
+
+        <p><a href="privacy.html">Política de privacidad</a> · <a href="terms.html">Condiciones de uso</a> · <a href="delete-account.html">Eliminación de la cuenta</a></p>
+
+        <div class="contact">
+          <strong>Contactar con soporte</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="it" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Pagina di assistenza ufficiale</p>
+
+        <p>
+          Grazie per giocare a <strong>Crosslingo</strong>! Se hai un problema, una domanda o vuoi darci un
+          parere, siamo felici di aiutarti.
+        </p>
+
+        <h2>Argomenti frequenti</h2>
+
+        <ul>
+          <li>Arresti anomali o problemi di prestazioni</li>
+          <li>Domande sul gioco o sulle regole</li>
+          <li>Definizioni o risposte sbagliate o poco chiare</li>
+          <li>Segnalazioni di bug e problemi tecnici</li>
+          <li>Suggerimenti per i prossimi aggiornamenti</li>
+        </ul>
+
+        <p>
+          Quando segnali un problema, indica il modello del dispositivo e, se possibile, il livello o il numero
+          del cruciverba del giorno.
+        </p>
+
+        <p><a href="privacy.html">Informativa sulla privacy</a> · <a href="terms.html">Condizioni d'uso</a> · <a href="delete-account.html">Eliminazione dell'account</a></p>
+
+        <div class="contact">
+          <strong>Contatta l'assistenza</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
     </div>
 
     <footer id="page-footer">
@@ -250,57 +364,53 @@
 
   <script>
     const pageTitles = {
-      en: "Crosslingo - Support",
-      tr: "Crosslingo - Destek"
+      "en": "Crosslingo - Support",
+      "tr": "Crosslingo - Destek",
+      "de": "Crosslingo - Support",
+      "fr": "Crosslingo - Assistance",
+      "es": "Crosslingo - Soporte",
+      "it": "Crosslingo - Assistenza"
     };
-
     const pageFooters = {
-      en: "© 2026 Spancer Studios. All rights reserved.",
-      tr: "© 2026 Spancer Studios. Tüm hakları saklıdır."
+      "en": "© 2026 Spancer Studios. All rights reserved.",
+      "tr": "© 2026 Spancer Studios. Tüm hakları saklıdır.",
+      "de": "© 2026 Spancer Studios. Alle Rechte vorbehalten.",
+      "fr": "© 2026 Spancer Studios. Tous droits réservés.",
+      "es": "© 2026 Spancer Studios. Todos los derechos reservados.",
+      "it": "© 2026 Spancer Studios. Tutti i diritti riservati."
     };
+    const pageLabels = {"en": "Language", "tr": "Dil", "de": "Sprache", "fr": "Langue", "es": "Idioma", "it": "Lingua"};
 
-    const pageButtons = document.querySelectorAll(".language-button");
     const pageSections = document.querySelectorAll(".lang");
-    const pageSwitcher = document.querySelector(".language-switcher");
+    const pageSelect = document.getElementById("language-select");
     const pageFooter = document.getElementById("page-footer");
 
     function changePageLanguage(language) {
-      const selectedLanguage = language === "tr" ? "tr" : "en";
-
+      const selectedLanguage = pageTitles[language] ? language : "en";
       pageSections.forEach((section) => {
         section.classList.toggle("active", section.id === selectedLanguage);
       });
-
-      pageButtons.forEach((button) => {
-        const isActive = button.dataset.language === selectedLanguage;
-        button.classList.toggle("active", isActive);
-        button.setAttribute("aria-pressed", String(isActive));
-      });
-
+      pageSelect.value = selectedLanguage;
+      pageSelect.setAttribute("aria-label", pageLabels[selectedLanguage]);
       document.documentElement.lang = selectedLanguage;
       document.title = pageTitles[selectedLanguage];
       pageFooter.textContent = pageFooters[selectedLanguage];
-      pageSwitcher.setAttribute(
-        "aria-label",
-        selectedLanguage === "tr" ? "Dil seçimi" : "Language selection"
-      );
-
       try {
         localStorage.setItem("cengel-page-language", selectedLanguage);
       } catch (e) {}
     }
 
-    pageButtons.forEach((button) => {
-      button.addEventListener("click", () => changePageLanguage(button.dataset.language));
-    });
+    pageSelect.addEventListener("change", () => changePageLanguage(pageSelect.value));
 
     let savedPageLanguage = null;
     try {
       savedPageLanguage = localStorage.getItem("cengel-page-language");
     } catch (e) {}
-    const browserPageLanguage = navigator.language.toLowerCase().startsWith("tr") ? "tr" : "en";
+    const browserPageLanguage = (navigator.languages || [navigator.language])
+      .map((l) => l.toLowerCase().slice(0, 2))
+      .find((l) => pageTitles[l]);
 
-    changePageLanguage(savedPageLanguage || browserPageLanguage);
+    changePageLanguage(savedPageLanguage || browserPageLanguage || "en");
   </script>
 
 </body>

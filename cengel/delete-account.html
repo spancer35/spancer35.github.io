@@ -114,39 +114,21 @@
       margin-bottom: 18px;
     }
 
-    .language-switcher {
-      display: inline-flex;
-      padding: 4px;
+    .language-select {
+      padding: 7px 34px 7px 14px;
       border: 1px solid #d1d5db;
       border-radius: 999px;
-      background: #f3f4f6;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-    }
-
-    .language-button {
-      min-width: 52px;
-      padding: 7px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: #6b7280;
+      background: #f3f4f6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236b7280' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;
+      color: #1f2937;
       font: inherit;
       font-weight: 700;
       cursor: pointer;
-      transition: 0.2s ease;
+      appearance: none;
+      -webkit-appearance: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
 
-    .language-button:hover {
-      color: #1f2937;
-    }
-
-    .language-button.active {
-      background: #2563eb;
-      color: #fff;
-      box-shadow: 0 2px 5px rgba(37, 99, 235, 0.28);
-    }
-
-    .language-button:focus-visible {
+    .language-select:focus-visible {
       outline: 3px solid rgba(37, 99, 235, 0.28);
       outline-offset: 2px;
     }
@@ -182,11 +164,14 @@
 
   <div class="container">
     <div class="language-switcher-wrapper">
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
-        <button class="language-button" type="button" data-language="tr" aria-pressed="false">TR</button>
-        <button class="language-button" type="button" data-language="de" aria-pressed="false">DE</button>
-      </div>
+              <select id="language-select" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="tr">Türkçe</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="it">Italiano</option>
+        </select>
     </div>
 
     <div class="card">
@@ -427,6 +412,240 @@
         </div>
       </section>
 
+      <section id="fr" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Suppression du compte · Dernière mise à jour : 30 octobre 2026</p>
+
+        <p>
+          Cette page concerne <strong>Crosslingo: Word Puzzles</strong> de <strong>spancer studios</strong>
+          (Google Play et App Store).
+        </p>
+        <p>
+          Tu peux supprimer ton compte <strong>Crosslingo</strong> et ta sauvegarde cloud à tout moment,
+          directement dans l'application. Si tu n'as plus l'application, tu peux nous le demander par e-mail.
+        </p>
+
+        <div class="box">
+          <h2>Supprimer ton compte dans l'application</h2>
+          <ol>
+            <li>Ouvre Crosslingo et touche l'icône d'engrenage sur l'écran principal pour ouvrir les <strong>Réglages</strong>.</li>
+            <li>Sous <strong>Compte</strong>, touche <strong>Supprimer le compte</strong>.</li>
+            <li>Confirme avec <strong>Supprimer</strong>. Si tu t'es connecté il y a longtemps, il peut t'être demandé de te reconnecter une fois avec Google ou Apple.</li>
+          </ol>
+          <p>Ton compte, ta sauvegarde cloud et la progression sur cet appareil sont supprimés immédiatement, et le jeu redémarre comme une nouvelle installation.</p>
+        </div>
+
+        <h2>Supprimer ton compte sans l'application</h2>
+        <p>
+          Envoie un e-mail à <a href="mailto:info@spancerstudios.com?subject=Crosslingo%20account%20deletion">info@spancerstudios.com</a>
+          avec l'objet « Crosslingo account deletion », depuis l'adresse e-mail du compte Google ou Apple que tu
+          as utilisé pour te connecter à Crosslingo (pour les comptes Apple avec « Masquer mon adresse e-mail »,
+          indique-nous l'adresse de relais). Nous supprimons ton compte et ta sauvegarde cloud sous 30 jours et te
+          le confirmons par e-mail.
+        </p>
+        <p>
+          Si tu n'as jamais lié de compte Google ou Apple, ta progression se trouve uniquement sur ton appareil et
+          dans un compte anonyme que nous ne pouvons pas relier à toi : supprime-le dans l'application comme
+          indiqué ci-dessus, ou désinstalle simplement l'application.
+        </p>
+
+        <h2>Supprimer une partie de tes données sans supprimer ton compte</h2>
+        <p>
+          Pour supprimer uniquement ta sauvegarde cloud (niveaux terminés, carnet de mots et résultats du jour) en
+          gardant ton compte, écris à <a href="mailto:info@spancerstudios.com?subject=Crosslingo%20data%20deletion">info@spancerstudios.com</a>
+          avec l'objet « Crosslingo data deletion » depuis l'adresse e-mail avec laquelle tu t'es connecté. Nous la
+          supprimons sous 30 jours et te le confirmons par e-mail. La progression sur ton appareil n'est pas touchée.
+        </p>
+
+        <h2>Ce qui est supprimé</h2>
+        <ul>
+          <li>Ton compte de connexion : l'identifiant utilisateur et, s'ils sont liés, l'adresse e-mail et le nom de ton compte Google ou Apple.</li>
+          <li>Ta sauvegarde cloud : niveaux terminés et étoiles, ton carnet de mots et tes résultats de la grille du jour.</li>
+          <li>Si tu supprimes dans l'application : la progression et les réglages stockés sur ton appareil.</li>
+        </ul>
+
+        <h2>Délais</h2>
+        <ul>
+          <li>Dans l'application : immédiatement. Nous ne gardons aucune copie de ta sauvegarde cloud.</li>
+          <li>Par e-mail : sous 30 jours après ta demande.</li>
+        </ul>
+
+        <h2>Ce qui n'est pas supprimé</h2>
+        <ul>
+          <li>Si tu nous écris, la progression stockée sur ton appareil y reste jusqu'à ce que tu effaces les données de l'application ou la désinstalles.</li>
+          <li>Les statistiques d'utilisation (Google Analytics for Firebase) et les rapports de plantage (Firebase
+            Crashlytics) ne sont pas liés à ton compte ; Google les supprime automatiquement après leur durée de
+            conservation (14 mois maximum pour les statistiques, 90 jours pour les rapports de plantage).</li>
+          <li>Les données publicitaires sont gérées par Google AdMob ; tu peux réinitialiser ou supprimer ton
+            identifiant publicitaire dans les paramètres de ton appareil.</li>
+        </ul>
+
+        <p>
+          Plus de détails dans notre <a href="privacy.html">Politique de confidentialité</a>.
+        </p>
+
+        <div class="contact">
+          <strong>Contact</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="es" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Eliminación de la cuenta · Última actualización: 30 de octubre de 2026</p>
+
+        <p>
+          Esta página es para <strong>Crosslingo: Word Puzzles</strong> de <strong>spancer studios</strong>
+          (Google Play y App Store).
+        </p>
+        <p>
+          Puedes eliminar tu cuenta de <strong>Crosslingo</strong> y tu copia en la nube en cualquier momento,
+          directamente en la app. Si ya no tienes la app, puedes pedírnoslo por correo electrónico.
+        </p>
+
+        <div class="box">
+          <h2>Eliminar tu cuenta en la app</h2>
+          <ol>
+            <li>Abre Crosslingo y toca el icono del engranaje en la pantalla principal para abrir los <strong>Ajustes</strong>.</li>
+            <li>En <strong>Cuenta</strong>, toca <strong>Eliminar cuenta</strong>.</li>
+            <li>Confirma con <strong>Eliminar</strong>. Si iniciaste sesión hace tiempo, puede que tengas que volver a iniciar sesión con Google o Apple una vez.</li>
+          </ol>
+          <p>Tu cuenta, tu copia en la nube y el progreso de este dispositivo se eliminan al instante, y el juego empieza de nuevo como una instalación nueva.</p>
+        </div>
+
+        <h2>Eliminar tu cuenta sin la app</h2>
+        <p>
+          Envía un correo a <a href="mailto:info@spancerstudios.com?subject=Crosslingo%20account%20deletion">info@spancerstudios.com</a>
+          con el asunto «Crosslingo account deletion», desde la dirección de correo de la cuenta de Google o Apple
+          con la que iniciaste sesión en Crosslingo (en cuentas de Apple con «Ocultar mi correo», indícanos la
+          dirección de reenvío). Eliminamos tu cuenta y tu copia en la nube en un plazo de 30 días y te lo
+          confirmamos por correo.
+        </p>
+        <p>
+          Si nunca vinculaste una cuenta de Google o Apple, tu progreso solo está en tu dispositivo y en una cuenta
+          anónima que no podemos relacionar contigo: elimínala en la app como se explica arriba o simplemente
+          desinstala la app.
+        </p>
+
+        <h2>Eliminar parte de tus datos sin eliminar tu cuenta</h2>
+        <p>
+          Para eliminar solo tu copia en la nube (niveles terminados, cuaderno de palabras y resultados diarios) y
+          conservar tu cuenta, escribe a <a href="mailto:info@spancerstudios.com?subject=Crosslingo%20data%20deletion">info@spancerstudios.com</a>
+          con el asunto «Crosslingo data deletion» desde la dirección con la que iniciaste sesión. La eliminamos en
+          un plazo de 30 días y te lo confirmamos por correo. El progreso de tu dispositivo no se ve afectado.
+        </p>
+
+        <h2>Qué se elimina</h2>
+        <ul>
+          <li>Tu cuenta de inicio de sesión: el ID de usuario y, si está vinculada, la dirección de correo y el nombre de tu cuenta de Google o Apple.</li>
+          <li>Tu copia en la nube: niveles terminados y estrellas, tu cuaderno de palabras y tus resultados del crucigrama diario.</li>
+          <li>Si eliminas en la app: el progreso y los ajustes guardados en tu dispositivo.</li>
+        </ul>
+
+        <h2>Cuánto tarda</h2>
+        <ul>
+          <li>En la app: al instante. No guardamos copias de seguridad de tu copia en la nube.</li>
+          <li>Por correo: en un plazo de 30 días desde tu solicitud.</li>
+        </ul>
+
+        <h2>Qué no se elimina</h2>
+        <ul>
+          <li>Si nos lo pides por correo, el progreso guardado en tu dispositivo sigue allí hasta que borres los datos de la app o la desinstales.</li>
+          <li>Las estadísticas de uso (Google Analytics for Firebase) y los informes de fallos (Firebase
+            Crashlytics) no están vinculados a tu cuenta; Google los elimina automáticamente tras su periodo de
+            conservación (máximo 14 meses para las estadísticas, 90 días para los informes de fallos).</li>
+          <li>Los datos publicitarios los gestiona Google AdMob; puedes restablecer o eliminar tu ID de publicidad
+            en los ajustes de tu dispositivo.</li>
+        </ul>
+
+        <p>
+          Más detalles en nuestra <a href="privacy.html">Política de privacidad</a>.
+        </p>
+
+        <div class="contact">
+          <strong>Contacto</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="it" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Eliminazione dell'account · Ultimo aggiornamento: 30 ottobre 2026</p>
+
+        <p>
+          Questa pagina riguarda <strong>Crosslingo: Word Puzzles</strong> di <strong>spancer studios</strong>
+          (Google Play e App Store).
+        </p>
+        <p>
+          Puoi eliminare il tuo account <strong>Crosslingo</strong> e il salvataggio nel cloud in qualsiasi
+          momento, direttamente nell'app. Se non hai più l'app, puoi chiedercelo via email.
+        </p>
+
+        <div class="box">
+          <h2>Eliminare l'account nell'app</h2>
+          <ol>
+            <li>Apri Crosslingo e tocca l'icona dell'ingranaggio nella schermata principale per aprire le <strong>Impostazioni</strong>.</li>
+            <li>In <strong>Account</strong>, tocca <strong>Elimina account</strong>.</li>
+            <li>Conferma con <strong>Elimina</strong>. Se hai effettuato l'accesso tempo fa, potrebbe esserti chiesto di accedere di nuovo con Google o Apple.</li>
+          </ol>
+          <p>Il tuo account, il salvataggio nel cloud e i progressi su questo dispositivo vengono eliminati subito, e il gioco riparte come una nuova installazione.</p>
+        </div>
+
+        <h2>Eliminare l'account senza l'app</h2>
+        <p>
+          Invia un'email a <a href="mailto:info@spancerstudios.com?subject=Crosslingo%20account%20deletion">info@spancerstudios.com</a>
+          con oggetto «Crosslingo account deletion», dall'indirizzo email dell'account Google o Apple con cui hai
+          effettuato l'accesso a Crosslingo (per gli account Apple con «Nascondi la mia email», indicaci l'indirizzo
+          di inoltro). Eliminiamo il tuo account e il salvataggio nel cloud entro 30 giorni e te lo confermiamo
+          via email.
+        </p>
+        <p>
+          Se non hai mai collegato un account Google o Apple, i tuoi progressi sono solo sul tuo dispositivo e in
+          un account anonimo che non possiamo ricondurre a te: eliminalo nell'app come descritto sopra, oppure
+          disinstalla semplicemente l'app.
+        </p>
+
+        <h2>Eliminare parte dei dati senza eliminare l'account</h2>
+        <p>
+          Per eliminare solo il salvataggio nel cloud (livelli completati, quaderno di parole e risultati
+          giornalieri) e mantenere l'account, scrivi a <a href="mailto:info@spancerstudios.com?subject=Crosslingo%20data%20deletion">info@spancerstudios.com</a>
+          con oggetto «Crosslingo data deletion» dall'indirizzo con cui hai effettuato l'accesso. Lo eliminiamo
+          entro 30 giorni e te lo confermiamo via email. I progressi sul dispositivo non vengono toccati.
+        </p>
+
+        <h2>Cosa viene eliminato</h2>
+        <ul>
+          <li>Il tuo account di accesso: l'ID utente e, se collegati, l'indirizzo email e il nome del tuo account Google o Apple.</li>
+          <li>Il salvataggio nel cloud: livelli completati e stelle, il quaderno di parole e i risultati del cruciverba del giorno.</li>
+          <li>Se elimini nell'app: i progressi e le impostazioni salvati sul dispositivo.</li>
+        </ul>
+
+        <h2>Quanto tempo serve</h2>
+        <ul>
+          <li>Nell'app: subito. Non conserviamo copie di backup del salvataggio nel cloud.</li>
+          <li>Via email: entro 30 giorni dalla richiesta.</li>
+        </ul>
+
+        <h2>Cosa non viene eliminato</h2>
+        <ul>
+          <li>Se ce lo chiedi via email, i progressi salvati sul dispositivo restano lì finché non cancelli i dati dell'app o la disinstalli.</li>
+          <li>Le statistiche di utilizzo (Google Analytics for Firebase) e i rapporti sugli arresti anomali
+            (Firebase Crashlytics) non sono collegati al tuo account; Google li elimina automaticamente dopo il
+            periodo di conservazione (massimo 14 mesi per le statistiche, 90 giorni per i rapporti).</li>
+          <li>I dati pubblicitari sono gestiti da Google AdMob; puoi reimpostare o eliminare il tuo ID pubblicità
+            nelle impostazioni del dispositivo.</li>
+        </ul>
+
+        <p>
+          Maggiori dettagli nella nostra <a href="privacy.html">Informativa sulla privacy</a>.
+        </p>
+
+        <div class="contact">
+          <strong>Contatti</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
     </div>
 
     <footer id="page-footer">
@@ -436,59 +655,53 @@
 
   <script>
     const pageTitles = {
-      en: "Crosslingo - Account Deletion",
-      tr: "Crosslingo - Hesap Silme",
-      de: "Crosslingo - Kontolöschung"
+      "en": "Crosslingo - Account Deletion",
+      "tr": "Crosslingo - Hesap Silme",
+      "de": "Crosslingo - Kontolöschung",
+      "fr": "Crosslingo - Suppression du compte",
+      "es": "Crosslingo - Eliminación de la cuenta",
+      "it": "Crosslingo - Eliminazione dell'account"
     };
-
     const pageFooters = {
-      en: "© 2026 Spancer Studios. All rights reserved.",
-      tr: "© 2026 Spancer Studios. Tüm hakları saklıdır.",
-      de: "© 2026 Spancer Studios. Alle Rechte vorbehalten."
+      "en": "© 2026 Spancer Studios. All rights reserved.",
+      "tr": "© 2026 Spancer Studios. Tüm hakları saklıdır.",
+      "de": "© 2026 Spancer Studios. Alle Rechte vorbehalten.",
+      "fr": "© 2026 Spancer Studios. Tous droits réservés.",
+      "es": "© 2026 Spancer Studios. Todos los derechos reservados.",
+      "it": "© 2026 Spancer Studios. Tutti i diritti riservati."
     };
+    const pageLabels = {"en": "Language", "tr": "Dil", "de": "Sprache", "fr": "Langue", "es": "Idioma", "it": "Lingua"};
 
-    const pageButtons = document.querySelectorAll(".language-button");
     const pageSections = document.querySelectorAll(".lang");
-    const pageSwitcher = document.querySelector(".language-switcher");
+    const pageSelect = document.getElementById("language-select");
     const pageFooter = document.getElementById("page-footer");
 
     function changePageLanguage(language) {
       const selectedLanguage = pageTitles[language] ? language : "en";
-
       pageSections.forEach((section) => {
         section.classList.toggle("active", section.id === selectedLanguage);
       });
-
-      pageButtons.forEach((button) => {
-        const isActive = button.dataset.language === selectedLanguage;
-        button.classList.toggle("active", isActive);
-        button.setAttribute("aria-pressed", String(isActive));
-      });
-
+      pageSelect.value = selectedLanguage;
+      pageSelect.setAttribute("aria-label", pageLabels[selectedLanguage]);
       document.documentElement.lang = selectedLanguage;
       document.title = pageTitles[selectedLanguage];
       pageFooter.textContent = pageFooters[selectedLanguage];
-      pageSwitcher.setAttribute(
-        "aria-label",
-        { en: "Language selection", tr: "Dil seçimi", de: "Sprachauswahl" }[selectedLanguage]
-      );
-
       try {
         localStorage.setItem("cengel-page-language", selectedLanguage);
       } catch (e) {}
     }
 
-    pageButtons.forEach((button) => {
-      button.addEventListener("click", () => changePageLanguage(button.dataset.language));
-    });
+    pageSelect.addEventListener("change", () => changePageLanguage(pageSelect.value));
 
     let savedPageLanguage = null;
     try {
       savedPageLanguage = localStorage.getItem("cengel-page-language");
     } catch (e) {}
-    const browserPageLanguage = navigator.language.toLowerCase().slice(0, 2);
+    const browserPageLanguage = (navigator.languages || [navigator.language])
+      .map((l) => l.toLowerCase().slice(0, 2))
+      .find((l) => pageTitles[l]);
 
-    changePageLanguage(savedPageLanguage || browserPageLanguage);
+    changePageLanguage(savedPageLanguage || browserPageLanguage || "en");
   </script>
 
 </body>

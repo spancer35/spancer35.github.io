@@ -114,39 +114,21 @@
       margin-bottom: 18px;
     }
 
-    .language-switcher {
-      display: inline-flex;
-      padding: 4px;
+    .language-select {
+      padding: 7px 34px 7px 14px;
       border: 1px solid #d1d5db;
       border-radius: 999px;
-      background: #f3f4f6;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-    }
-
-    .language-button {
-      min-width: 52px;
-      padding: 7px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: #6b7280;
+      background: #f3f4f6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236b7280' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;
+      color: #1f2937;
       font: inherit;
       font-weight: 700;
       cursor: pointer;
-      transition: 0.2s ease;
+      appearance: none;
+      -webkit-appearance: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
 
-    .language-button:hover {
-      color: #1f2937;
-    }
-
-    .language-button.active {
-      background: #2563eb;
-      color: #fff;
-      box-shadow: 0 2px 5px rgba(37, 99, 235, 0.28);
-    }
-
-    .language-button:focus-visible {
+    .language-select:focus-visible {
       outline: 3px solid rgba(37, 99, 235, 0.28);
       outline-offset: 2px;
     }
@@ -182,11 +164,14 @@
 
   <div class="container">
     <div class="language-switcher-wrapper">
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
-        <button class="language-button" type="button" data-language="tr" aria-pressed="false">TR</button>
-        <button class="language-button" type="button" data-language="de" aria-pressed="false">DE</button>
-      </div>
+              <select id="language-select" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="tr">Türkçe</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="it">Italiano</option>
+        </select>
     </div>
 
     <div class="card">
@@ -533,6 +518,362 @@
         </div>
       </section>
 
+      <section id="fr" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Conditions d'utilisation · Dernière mise à jour : 30 novembre 2026</p>
+        <p><em>Ceci est une traduction. En cas de différence, la version anglaise fait foi.</em></p>
+
+        <p>
+          Ces conditions s'appliquent à <strong>Crosslingo: Word Puzzles</strong> (« l'application ») de
+          <strong>spancer studios</strong>, exploitée par Huseyin Ekin en tant que développeur individuel
+          (« nous »). En utilisant l'application, tu les acceptes. Si tu ne les acceptes pas, n'utilise pas
+          l'application.
+        </p>
+
+        <h2>1. Qui peut utiliser l'application</h2>
+        <p>
+          L'application est destinée aux personnes de 13 ans et plus. Si tu n'as pas atteint l'âge de la majorité
+          là où tu vis, un parent ou un tuteur doit accepter ces conditions avec toi.
+        </p>
+
+        <h2>2. Ta licence</h2>
+        <p>
+          Nous t'accordons une licence personnelle, non exclusive et non transférable pour utiliser
+          l'application sur les appareils que tu possèdes ou contrôles, pour ton usage personnel et non
+          commercial. Tu ne peux pas copier, vendre, louer, décompiler ni modifier l'application, ses grilles ou
+          ses listes de mots, sauf si la loi le permet.
+        </p>
+        <p>
+          Si tu as obtenu l'application sur l'App Store, le Contrat de licence d'utilisateur final des
+          applications sous licence d'Apple s'applique aussi. Si tu l'as obtenue sur Google Play, les Conditions
+          d'utilisation de Google Play s'appliquent aussi.
+        </p>
+
+        <h2>3. Compte</h2>
+        <p>
+          L'application crée un compte anonyme pour sauvegarder ta progression. Tu peux lier un compte Google ou
+          Apple pour la retrouver sur d'autres appareils. Garde l'accès à ce compte en sécurité. Tu peux
+          supprimer ton compte à tout moment dans l'application ; voir
+          <a href="delete-account.html">Suppression du compte</a>.
+        </p>
+
+        <h2>4. Publicités et indices</h2>
+        <p>
+          L'application est gratuite et affiche des publicités de Google AdMob. Certaines sont des publicités
+          récompensées facultatives qui te donnent des indices ou d'autres aides. Les indices et les aides n'ont
+          aucune valeur monétaire, ne peuvent être ni échangés ni transférés, et nous pouvons changer le nombre
+          que tu reçois. Les publicités sont fournies par des tiers ; nous ne sommes pas responsables de leur
+          contenu ni des produits qu'elles présentent.
+        </p>
+
+        <h2>5. Achats</h2>
+        <p>
+          Si nous proposons des achats intégrés ou des abonnements, ils sont traités par Apple ou Google selon
+          leurs conditions, y compris leurs règles de remboursement. Les prix et ce que tu obtiens sont indiqués
+          avant l'achat. Tu peux gérer ou résilier les abonnements dans les réglages de ton compte App Store ou
+          Google Play.
+        </p>
+
+        <h2>6. Utilisation loyale</h2>
+        <p>
+          N'abuse pas de l'application : ne triche pas avec des outils automatisés, ne perturbe pas ses serveurs,
+          n'essaie pas d'obtenir des récompenses sans regarder les publicités et ne l'utilise pas d'une manière
+          contraire à la loi. Nous pouvons limiter ou supprimer l'accès de toute personne qui le fait.
+        </p>
+
+        <h2>7. Contenu pédagogique</h2>
+        <p>
+          Les grilles, définitions et traductions sont préparées avec soin, mais elles servent à s'entraîner et à
+          s'amuser. Nous ne pouvons pas garantir qu'elles soient toujours complètes ou sans erreur, et
+          l'application ne remplace pas un cours de langue ni une préparation aux examens. Si tu repères une
+          erreur, dis-le-nous.
+        </p>
+
+        <h2>8. Propriété</h2>
+        <p>
+          L'application, son design, ses grilles et ses listes de mots nous appartiennent ou appartiennent à nos
+          concédants. Les polices et autres composants tiers sont utilisés selon leurs propres licences.
+        </p>
+
+        <h2>9. Modifications et disponibilité</h2>
+        <p>
+          Nous pouvons mettre à jour, modifier ou arrêter certaines parties de l'application, par exemple pour
+          ajouter du contenu ou corriger des problèmes. Nous faisons en sorte que l'application fonctionne, mais
+          nous ne pouvons pas garantir qu'elle sera toujours disponible ni sans erreur.
+        </p>
+
+        <h2>10. Responsabilité</h2>
+        <p>
+          L'application est fournie gratuitement. Dans la mesure permise par la loi, nous ne sommes pas
+          responsables des pertes indirectes ni de la perte de progression ou de données. Rien dans ces conditions
+          ne limite une responsabilité qui ne peut pas l'être par la loi, comme en cas de faute intentionnelle ou
+          de négligence grave, et rien n'affecte tes droits de consommateur selon les lois impératives du pays où
+          tu vis.
+        </p>
+
+        <h2>11. Fin de l'utilisation</h2>
+        <p>
+          Tu peux arrêter d'utiliser l'application à tout moment et supprimer ton compte. Nous pouvons suspendre
+          ou supprimer l'accès en cas de violation grave ou répétée de ces conditions.
+        </p>
+
+        <h2>12. Droit applicable et litiges</h2>
+        <p>
+          Ces conditions sont régies par le droit turc. Si tu es un consommateur, tu conserves aussi la protection
+          des lois impératives de protection des consommateurs du pays où tu vis, et tu peux saisir les tribunaux
+          de ce pays. Contacte-nous d'abord : la plupart des problèmes se règlent par e-mail.
+        </p>
+
+        <h2>13. Modifications de ces conditions</h2>
+        <p>
+          Nous pouvons mettre à jour ces conditions. Nous changerons la date en haut et, pour les changements
+          importants, nous te prévenons dans l'application ou sur cette page avant leur entrée en vigueur.
+        </p>
+
+        <p>
+          La façon dont nous traitons tes données est expliquée dans notre
+          <a href="privacy.html">Politique de confidentialité</a>.
+        </p>
+
+        <div class="contact">
+          <strong>Contact</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="es" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Condiciones de uso · Última actualización: 30 de noviembre de 2026</p>
+        <p><em>Esta es una traducción. En caso de diferencia, prevalece la versión en inglés.</em></p>
+
+        <p>
+          Estas condiciones se aplican a <strong>Crosslingo: Word Puzzles</strong> («la app») de
+          <strong>spancer studios</strong>, gestionada por Huseyin Ekin como desarrollador individual
+          («nosotros»). Al usar la app las aceptas. Si no las aceptas, no uses la app.
+        </p>
+
+        <h2>1. Quién puede usar la app</h2>
+        <p>
+          La app está pensada para personas de 13 años o más. Si no tienes la mayoría de edad donde vives, un
+          padre, madre o tutor debe aceptar estas condiciones contigo.
+        </p>
+
+        <h2>2. Tu licencia</h2>
+        <p>
+          Te concedemos una licencia personal, no exclusiva e intransferible para usar la app en dispositivos que
+          poseas o controles, para tu uso personal y no comercial. No puedes copiar, vender, alquilar, aplicar
+          ingeniería inversa ni modificar la app, sus crucigramas ni sus listas de palabras, salvo que la ley lo
+          permita.
+        </p>
+        <p>
+          Si obtuviste la app en el App Store, también se aplica el Contrato de licencia de usuario final de
+          aplicaciones con licencia de Apple. Si la obtuviste en Google Play, también se aplican las Condiciones
+          de servicio de Google Play.
+        </p>
+
+        <h2>3. Cuenta</h2>
+        <p>
+          La app crea una cuenta anónima para guardar tu progreso. Puedes vincular una cuenta de Google o Apple
+          para conservarlo en otros dispositivos. Mantén seguro el acceso a esa cuenta. Puedes eliminar tu cuenta
+          en cualquier momento en la app; consulta <a href="delete-account.html">Eliminación de la cuenta</a>.
+        </p>
+
+        <h2>4. Anuncios y pistas</h2>
+        <p>
+          La app es gratuita y muestra anuncios de Google AdMob. Algunos son anuncios con recompensa opcionales
+          que te dan pistas u otras ayudas. Las pistas y ayudas no tienen valor económico, no se pueden canjear ni
+          transferir, y podemos cambiar cuántas recibes. Los anuncios los proporcionan terceros; no somos
+          responsables de su contenido ni de los productos que anuncian.
+        </p>
+
+        <h2>5. Compras</h2>
+        <p>
+          Si ofrecemos compras dentro de la app o suscripciones, Apple o Google las procesan según sus
+          condiciones, incluidas sus normas de reembolso. Los precios y lo que obtienes se muestran antes de
+          comprar. Puedes gestionar o cancelar las suscripciones en los ajustes de tu cuenta del App Store o de
+          Google Play.
+        </p>
+
+        <h2>6. Uso justo</h2>
+        <p>
+          No hagas un mal uso de la app: no hagas trampas con herramientas automáticas, no interfieras con sus
+          servidores, no intentes conseguir recompensas sin ver los anuncios ni la uses de forma contraria a la
+          ley. Podemos limitar o retirar el acceso a quien lo haga.
+        </p>
+
+        <h2>7. Contenido didáctico</h2>
+        <p>
+          Los crucigramas, pistas y traducciones están hechos con cuidado, pero son para practicar y divertirse.
+          No podemos prometer que estén siempre completos o sin errores, y la app no sustituye a un curso de
+          idiomas ni a la preparación de exámenes. Si encuentras un error, cuéntanoslo.
+        </p>
+
+        <h2>8. Propiedad</h2>
+        <p>
+          La app, su diseño, sus crucigramas y sus listas de palabras nos pertenecen a nosotros o a nuestros
+          licenciantes. Las fuentes y otros componentes de terceros se usan según sus propias licencias.
+        </p>
+
+        <h2>9. Cambios y disponibilidad</h2>
+        <p>
+          Podemos actualizar, cambiar o retirar partes de la app, por ejemplo para añadir contenido o corregir
+          problemas. Procuramos que la app funcione, pero no podemos prometer que esté siempre disponible o sin
+          errores.
+        </p>
+
+        <h2>10. Responsabilidad</h2>
+        <p>
+          La app se ofrece gratis. En la medida en que la ley lo permita, no somos responsables de pérdidas
+          indirectas ni de la pérdida de progreso o datos. Nada en estas condiciones limita la responsabilidad que
+          la ley no permite limitar, como en caso de dolo o negligencia grave, y nada afecta a tus derechos como
+          consumidor según las leyes imperativas del país donde vives.
+        </p>
+
+        <h2>11. Fin del uso</h2>
+        <p>
+          Puedes dejar de usar la app en cualquier momento y eliminar tu cuenta. Podemos suspender o retirar el
+          acceso si estas condiciones se incumplen de forma grave o repetida.
+        </p>
+
+        <h2>12. Ley aplicable y conflictos</h2>
+        <p>
+          Estas condiciones se rigen por las leyes de Turquía. Si eres consumidor, conservas también la protección
+          de las leyes imperativas de consumo del país donde vives y puedes presentar una reclamación ante los
+          tribunales de ese país. Contáctanos primero: la mayoría de los problemas se resuelven por correo.
+        </p>
+
+        <h2>13. Cambios en estas condiciones</h2>
+        <p>
+          Podemos actualizar estas condiciones. Cambiaremos la fecha de arriba y, para los cambios importantes, te
+          avisaremos en la app o en esta página antes de que se apliquen.
+        </p>
+
+        <p>
+          Cómo tratamos tus datos se explica en nuestra <a href="privacy.html">Política de privacidad</a>.
+        </p>
+
+        <div class="contact">
+          <strong>Contacto</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="it" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Condizioni d'uso · Ultimo aggiornamento: 30 novembre 2026</p>
+        <p><em>Questa è una traduzione. In caso di differenze, prevale la versione inglese.</em></p>
+
+        <p>
+          Queste condizioni si applicano a <strong>Crosslingo: Word Puzzles</strong> («l'app») di
+          <strong>spancer studios</strong>, gestita da Huseyin Ekin come sviluppatore individuale («noi»). Usando
+          l'app le accetti. Se non le accetti, non usare l'app.
+        </p>
+
+        <h2>1. Chi può usare l'app</h2>
+        <p>
+          L'app è pensata per persone dai 13 anni in su. Se non hai raggiunto la maggiore età nel paese in cui
+          vivi, un genitore o tutore deve accettare queste condizioni insieme a te.
+        </p>
+
+        <h2>2. La tua licenza</h2>
+        <p>
+          Ti concediamo una licenza personale, non esclusiva e non trasferibile per usare l'app sui dispositivi
+          che possiedi o controlli, per uso personale e non commerciale. Non puoi copiare, vendere, noleggiare,
+          decompilare o modificare l'app, i suoi cruciverba o i suoi elenchi di parole, salvo quanto consentito
+          dalla legge.
+        </p>
+        <p>
+          Se hai ottenuto l'app dall'App Store, si applica anche il Contratto di licenza per l'utente finale delle
+          applicazioni concesse in licenza di Apple. Se l'hai ottenuta da Google Play, si applicano anche i
+          Termini di servizio di Google Play.
+        </p>
+
+        <h2>3. Account</h2>
+        <p>
+          L'app crea un account anonimo per salvare i tuoi progressi. Puoi collegare un account Google o Apple per
+          ritrovarli su altri dispositivi. Proteggi l'accesso a quell'account. Puoi eliminare il tuo account in
+          qualsiasi momento nell'app; vedi <a href="delete-account.html">Eliminazione dell'account</a>.
+        </p>
+
+        <h2>4. Annunci e suggerimenti</h2>
+        <p>
+          L'app è gratuita e mostra annunci di Google AdMob. Alcuni sono annunci con premio facoltativi che ti
+          danno suggerimenti o altri aiuti. Suggerimenti e aiuti non hanno valore economico, non possono essere
+          scambiati né trasferiti, e possiamo cambiare quanti ne ricevi. Gli annunci sono forniti da terzi; non
+          siamo responsabili del loro contenuto né dei prodotti pubblicizzati.
+        </p>
+
+        <h2>5. Acquisti</h2>
+        <p>
+          Se offriamo acquisti in-app o abbonamenti, sono gestiti da Apple o Google secondo le loro condizioni,
+          comprese le regole sui rimborsi. I prezzi e ciò che ottieni sono mostrati prima dell'acquisto. Puoi
+          gestire o annullare gli abbonamenti nelle impostazioni del tuo account App Store o Google Play.
+        </p>
+
+        <h2>6. Uso corretto</h2>
+        <p>
+          Non fare un uso improprio dell'app: non barare con strumenti automatici, non interferire con i suoi
+          server, non cercare di ottenere premi senza guardare gli annunci e non usarla in modo contrario alla
+          legge. Possiamo limitare o revocare l'accesso a chi lo fa.
+        </p>
+
+        <h2>7. Contenuti didattici</h2>
+        <p>
+          Cruciverba, definizioni e traduzioni sono preparati con cura, ma servono per esercitarsi e divertirsi.
+          Non possiamo garantire che siano sempre completi o privi di errori, e l'app non sostituisce un corso di
+          lingua o la preparazione agli esami. Se trovi un errore, faccelo sapere.
+        </p>
+
+        <h2>8. Proprietà</h2>
+        <p>
+          L'app, il suo design, i cruciverba e gli elenchi di parole appartengono a noi o ai nostri licenzianti. I
+          font e gli altri componenti di terzi sono usati secondo le rispettive licenze.
+        </p>
+
+        <h2>9. Modifiche e disponibilità</h2>
+        <p>
+          Possiamo aggiornare, modificare o interrompere parti dell'app, per esempio per aggiungere contenuti o
+          correggere problemi. Cerchiamo di mantenere l'app funzionante, ma non possiamo garantire che sia sempre
+          disponibile o priva di errori.
+        </p>
+
+        <h2>10. Responsabilità</h2>
+        <p>
+          L'app è fornita gratuitamente. Nei limiti consentiti dalla legge, non siamo responsabili per perdite
+          indirette o per la perdita di progressi o dati. Nulla in queste condizioni limita una responsabilità che
+          la legge non consente di limitare, come in caso di dolo o colpa grave, e nulla pregiudica i tuoi diritti
+          di consumatore secondo le leggi inderogabili del paese in cui vivi.
+        </p>
+
+        <h2>11. Fine dell'uso</h2>
+        <p>
+          Puoi smettere di usare l'app in qualsiasi momento ed eliminare il tuo account. Possiamo sospendere o
+          revocare l'accesso in caso di violazioni gravi o ripetute di queste condizioni.
+        </p>
+
+        <h2>12. Legge applicabile e controversie</h2>
+        <p>
+          Queste condizioni sono regolate dalla legge turca. Se sei un consumatore, mantieni anche la tutela delle
+          leggi inderogabili sui consumatori del paese in cui vivi e puoi rivolgerti ai tribunali di quel paese.
+          Contattaci prima: la maggior parte dei problemi si risolve via email.
+        </p>
+
+        <h2>13. Modifiche a queste condizioni</h2>
+        <p>
+          Possiamo aggiornare queste condizioni. Cambieremo la data in alto e, per le modifiche importanti, ti
+          avviseremo nell'app o su questa pagina prima che entrino in vigore.
+        </p>
+
+        <p>
+          Come trattiamo i tuoi dati è spiegato nella nostra <a href="privacy.html">Informativa sulla privacy</a>.
+        </p>
+
+        <div class="contact">
+          <strong>Contatti</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
     </div>
 
     <footer id="page-footer">
@@ -542,59 +883,53 @@
 
   <script>
     const pageTitles = {
-      en: "Crosslingo - Terms of Service",
-      tr: "Crosslingo - Kullanım Koşulları",
-      de: "Crosslingo - Nutzungsbedingungen"
+      "en": "Crosslingo - Terms of Service",
+      "tr": "Crosslingo - Kullanım Koşulları",
+      "de": "Crosslingo - Nutzungsbedingungen",
+      "fr": "Crosslingo - Conditions d'utilisation",
+      "es": "Crosslingo - Condiciones de uso",
+      "it": "Crosslingo - Condizioni d'uso"
     };
-
     const pageFooters = {
-      en: "© 2026 Spancer Studios. All rights reserved.",
-      tr: "© 2026 Spancer Studios. Tüm hakları saklıdır.",
-      de: "© 2026 Spancer Studios. Alle Rechte vorbehalten."
+      "en": "© 2026 Spancer Studios. All rights reserved.",
+      "tr": "© 2026 Spancer Studios. Tüm hakları saklıdır.",
+      "de": "© 2026 Spancer Studios. Alle Rechte vorbehalten.",
+      "fr": "© 2026 Spancer Studios. Tous droits réservés.",
+      "es": "© 2026 Spancer Studios. Todos los derechos reservados.",
+      "it": "© 2026 Spancer Studios. Tutti i diritti riservati."
     };
+    const pageLabels = {"en": "Language", "tr": "Dil", "de": "Sprache", "fr": "Langue", "es": "Idioma", "it": "Lingua"};
 
-    const pageButtons = document.querySelectorAll(".language-button");
     const pageSections = document.querySelectorAll(".lang");
-    const pageSwitcher = document.querySelector(".language-switcher");
+    const pageSelect = document.getElementById("language-select");
     const pageFooter = document.getElementById("page-footer");
 
     function changePageLanguage(language) {
       const selectedLanguage = pageTitles[language] ? language : "en";
-
       pageSections.forEach((section) => {
         section.classList.toggle("active", section.id === selectedLanguage);
       });
-
-      pageButtons.forEach((button) => {
-        const isActive = button.dataset.language === selectedLanguage;
-        button.classList.toggle("active", isActive);
-        button.setAttribute("aria-pressed", String(isActive));
-      });
-
+      pageSelect.value = selectedLanguage;
+      pageSelect.setAttribute("aria-label", pageLabels[selectedLanguage]);
       document.documentElement.lang = selectedLanguage;
       document.title = pageTitles[selectedLanguage];
       pageFooter.textContent = pageFooters[selectedLanguage];
-      pageSwitcher.setAttribute(
-        "aria-label",
-        { en: "Language selection", tr: "Dil seçimi", de: "Sprachauswahl" }[selectedLanguage]
-      );
-
       try {
         localStorage.setItem("cengel-page-language", selectedLanguage);
       } catch (e) {}
     }
 
-    pageButtons.forEach((button) => {
-      button.addEventListener("click", () => changePageLanguage(button.dataset.language));
-    });
+    pageSelect.addEventListener("change", () => changePageLanguage(pageSelect.value));
 
     let savedPageLanguage = null;
     try {
       savedPageLanguage = localStorage.getItem("cengel-page-language");
     } catch (e) {}
-    const browserPageLanguage = navigator.language.toLowerCase().slice(0, 2);
+    const browserPageLanguage = (navigator.languages || [navigator.language])
+      .map((l) => l.toLowerCase().slice(0, 2))
+      .find((l) => pageTitles[l]);
 
-    changePageLanguage(savedPageLanguage || browserPageLanguage);
+    changePageLanguage(savedPageLanguage || browserPageLanguage || "en");
   </script>
 
 </body>

@@ -114,39 +114,21 @@
       margin-bottom: 18px;
     }
 
-    .language-switcher {
-      display: inline-flex;
-      padding: 4px;
+    .language-select {
+      padding: 7px 34px 7px 14px;
       border: 1px solid #d1d5db;
       border-radius: 999px;
-      background: #f3f4f6;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-    }
-
-    .language-button {
-      min-width: 52px;
-      padding: 7px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: #6b7280;
+      background: #f3f4f6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236b7280' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;
+      color: #1f2937;
       font: inherit;
       font-weight: 700;
       cursor: pointer;
-      transition: 0.2s ease;
+      appearance: none;
+      -webkit-appearance: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
 
-    .language-button:hover {
-      color: #1f2937;
-    }
-
-    .language-button.active {
-      background: #2563eb;
-      color: #fff;
-      box-shadow: 0 2px 5px rgba(37, 99, 235, 0.28);
-    }
-
-    .language-button:focus-visible {
+    .language-select:focus-visible {
       outline: 3px solid rgba(37, 99, 235, 0.28);
       outline-offset: 2px;
     }
@@ -166,10 +148,14 @@
 
   <div class="container">
     <div class="language-switcher-wrapper">
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
-        <button class="language-button" type="button" data-language="tr" aria-pressed="false">TR</button>
-      </div>
+              <select id="language-select" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="tr">Türkçe</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+          <option value="it">Italiano</option>
+        </select>
     </div>
 
     <div class="card">
@@ -626,6 +612,908 @@
         </div>
       </section>
 
+      <section id="de" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Datenschutzerklärung · Zuletzt aktualisiert: 2. Dezember 2026</p>
+        <p><em>Dies ist eine Übersetzung. Bei Abweichungen gilt die englische Fassung.</em></p>
+
+        <p>
+          Diese Datenschutzerklärung erklärt, wie <strong>Crosslingo</strong> („die App“), entwickelt von
+          Spancer Studios, mit deinen Daten umgeht. Kurz gesagt: Du kannst ohne Anmeldung spielen; die App
+          legt für dich ein anonymes Konto an, damit dein Fortschritt in der Cloud gespeichert werden kann,
+          und du kannst ein Google- oder Apple-Konto verknüpfen, um ihn auf anderen Geräten zu behalten. Wir
+          nutzen Googles Firebase für Konten, Cloud-Speicherung, Nutzungsstatistiken und Absturzberichte,
+          und die kostenlose Version zeigt Werbung von Google AdMob. Wir verkaufen deine Daten niemals.
+        </p>
+
+        <h2>Auf deinem Gerät gespeicherte Daten</h2>
+        <p>Damit du dort weitermachen kannst, wo du aufgehört hast, speichert die App Folgendes nur auf deinem Gerät:</p>
+        <ul>
+          <li>Deinen Rätselfortschritt, Sterne und unfertige Level</li>
+          <li>Die Wörter, die du gelöst hast (dein Wortheft)</li>
+          <li>Ergebnisse des Tagesrätsels und deine Serie</li>
+          <li>Dein Tipp-Guthaben</li>
+          <li>App-Einstellungen (Sprachen, Erinnerungszeit) und deine Werbe-Einwilligung</li>
+        </ul>
+        <p>
+          Du kannst diese Daten auf deinem Gerät jederzeit löschen, indem du die App-Daten löschst oder die
+          App deinstallierst. Ein Teil davon liegt auch in deiner Cloud-Speicherung (siehe unten).
+        </p>
+
+        <h2>Konto und Anmeldung (Firebase Authentication)</h2>
+        <p>
+          Wenn du zu spielen beginnst, legt die App ein anonymes Konto mit einer zufälligen Nutzer-ID an; es
+          enthält keine persönlichen Daten. Unter Einstellungen → Konto kannst du ein Google- oder
+          Apple-Konto verknüpfen. Dann erhalten wir von Google oder Apple deine E-Mail-Adresse und, falls
+          vorhanden, deinen Namen (bei Apples „E-Mail-Adresse verbergen“ sehen wir nur eine
+          Weiterleitungsadresse). Wir nutzen sie nur, um dich anzumelden und dein Konto auf einem anderen
+          Gerät zu erkennen.
+        </p>
+
+        <h2>Cloud-Speicherung (Cloud Firestore)</h2>
+        <p>
+          Verknüpft mit deiner Nutzer-ID speichert die App in der Cloud: die abgeschlossenen Level und ihre
+          Sterne, dein Wortheft (die gelösten Wörter) und deine Ergebnisse im Tagesrätsel (Zeit und
+          benutzte Tipps). So kannst du auf einem anderen Gerät weiterspielen. Unfertige Rätsel, dein
+          Tipp-Guthaben und deine Einstellungen bleiben auf deinem Gerät. Die Cloud-Speicherung wird von
+          Google in der Europäischen Union (Firebase-Region eur3) gespeichert, und nur du hast Zugriff darauf.
+        </p>
+
+        <h2>Wortmeldungen (Cloud Firestore)</h2>
+        <p>
+          Du kannst einen Fehler in einem Wort melden, indem du auf die Flagge daneben tippst und einen Grund
+          wählst (falsche Übersetzung, unklarer Hinweis, Rechtschreibfehler, etwas anderes). Die Meldung
+          speichert deine Nutzer-ID, das Wort und seinen Hinweis, dein Sprachpaar, die Rätsel-ID, den
+          gewählten Grund und die App-Version; es gibt keinen Freitext. Wir nutzen Meldungen nur, um Fehler
+          in den Rätseln zu beheben. Sie werden mit deiner Cloud-Speicherung gespeichert (EU, eur3), und kein
+          anderer Spieler kann sie sehen.
+        </p>
+
+        <h2>Wöchentliche Rangliste (Cloud Firestore, Cloud Functions)</h2>
+        <p>
+          Wenn du ein Level, das Tagesrätsel oder eine andere Runde beendest, teilt die App unserem Server mit,
+          was du beendet hast (die Art, die Sprache, die du lernst, das Level oder den Tag, Sterne oder gelöste
+          Wörter), verknüpft mit deiner Nutzer-ID. Der Server berechnet deine Punkte und führt dich in der
+          Rangliste dieser Woche für die Sprache, die du lernst. <strong>Andere Spieler sehen deinen
+          Ranglistennamen und deine Wochenpunkte.</strong> Der Name wird aus einer Wortliste gewählt (zum
+          Beispiel „Schnelle Eule 482“); er ist nie dein echter Name oder deine E-Mail-Adresse, und du kannst
+          ihn unter Einstellungen → Konto ändern. Nur Spieler, die ein Google- oder Apple-Konto verknüpft
+          haben, werden aufgeführt; bis dahin werden deine Punkte gesammelt, aber niemand sonst sieht sie. Du
+          kannst dich unter Einstellungen → Spiel → „In der Rangliste zeigen“ ausblenden: Du sammelst weiter
+          Punkte, aber andere sehen dich nicht mehr. Die Ranglisten beginnen jeden Montag neu. Diese Daten
+          werden mit deiner Cloud-Speicherung gespeichert (EU, eur3).
+        </p>
+
+        <h2>Nutzungsstatistiken (Google Analytics for Firebase)</h2>
+        <p>
+          Um zu sehen, wie das Spiel gespielt wird, und es zu verbessern, erfasst die App Ereignisse wie den
+          Start und das Ende eines Rätsels, verdiente Sterne, benutzte Tipps, das Ansehen einer
+          Belohnungswerbung und das Lösen des Tagesrätsels, zusammen mit einer App-Instanz-ID, Geräte- und
+          App-Informationen und dem aus deiner IP-Adresse abgeleiteten ungefähren Standort. Diese Statistiken
+          sind nicht mit deinem Konto, deinem Namen oder deiner E-Mail-Adresse verknüpft. Im EWR, im
+          Vereinigten Königreich und in der Schweiz erfasst die App überhaupt keine Nutzungsstatistiken.
+        </p>
+
+        <h2>Absturzberichte (Firebase Crashlytics)</h2>
+        <p>
+          Wenn die App abstürzt, wird ein Absturzbericht mit den Fehlerdetails, dem Gerätemodell, dem
+          Betriebssystem, der App-Version und einer Installations-ID gesendet. Wir nutzen ihn nur zur
+          Fehlerbehebung; er wird 90 Tage aufbewahrt.
+        </p>
+
+        <h2>Statistiken der Download-Seite (GoatCounter)</h2>
+        <p>
+          Unsere Download-Seite (spancerstudios.com/crosslingo.html, spancerstudios.com/get_crosslingo.html),
+          die dich zu Google Play oder zum App Store weiterleitet, zählt Besuche mit GoatCounter: die Seite,
+          die Herkunftsmarkierung des Links (zum Beispiel <code>?src=instagram</code>), die verweisende
+          Website, Bildschirmbreite, Browser und ungefähres Land. Es werden keine Cookies verwendet und keine
+          IP-Adresse oder andere Kennung gespeichert, daher kann ein Besuch nicht mit dir verknüpft werden.
+          Die App selbst nutzt GoatCounter nicht.
+        </p>
+
+        <h2>Spieleinstellungen und neue Rätsel</h2>
+        <p>
+          Beim Start fragt die App bei Googles Servern (Firebase Remote Config und Firebase Hosting)
+          Spieleinstellungen ab, etwa wie viele Tipps du bekommst, sowie neue oder aktualisierte
+          Rätselpakete, und liest die aktuelle Uhrzeit von Google, damit tägliche Belohnungen fair
+          funktionieren. Diese Anfragen enthalten die IP-Adresse deines Geräts und, bei Remote Config, eine
+          Firebase-Installations-ID. Wir nutzen sie nur, um die Einstellungen und Rätsel zu liefern; wir
+          speichern sie nicht, und Google behandelt etwaige Server-Logs nach seinen eigenen Richtlinien.
+        </p>
+
+        <h2>Werbung (Google AdMob)</h2>
+        <p>
+          Die App zeigt Werbung von Google AdMob (Google LLC; für Nutzer im EWR und im Vereinigten Königreich
+          Google Ireland Limited): ein Banner im Menü, auf der Karte und im Wortheft, ab und zu eine
+          Vollbildwerbung vor dem Start eines Rätsels und, nur wenn du dich dafür entscheidest, eine
+          Belohnungswerbung für einen zusätzlichen Tipp. Um Werbung anzuzeigen und zu messen und Betrug zu
+          verhindern, kann Googles Werbesoftware in der App Folgendes erfassen:
+        </p>
+        <ul>
+          <li>Die Werbe-ID deines Geräts (Android-Werbe-ID oder Apples IDFA, letztere nur, wenn du unter iOS
+            Tracking erlaubst)</li>
+          <li>IP-Adresse und den daraus abgeleiteten ungefähren Standort</li>
+          <li>Geräte- und App-Informationen wie Gerätemodell, Betriebssystem, Sprache und App-Version</li>
+          <li>Daten zur Interaktion mit und Leistung von Werbung, etwa welche Anzeigen gezeigt oder angetippt wurden</li>
+          <li>Diagnosedaten der Werbesoftware, etwa Abstürze und Ladezeiten</li>
+        </ul>
+        <p>
+          Diese Daten werden von Google erfasst und verarbeitet, nicht von uns. Siehe
+          <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten von Apps nutzt, die
+          Google-Dienste verwenden</a> und die
+          <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.
+        </p>
+
+        <h2>Deine Werbe-Einstellungen</h2>
+        <ul>
+          <li><strong>Einwilligung (EWR, Vereinigtes Königreich, Schweiz):</strong> Beim ersten Start fragt
+            Googles Einwilligungsformular, ob Werbung personalisiert werden darf. Du kannst deine Wahl
+            jederzeit in der App unter Einstellungen → Werbung und Datenschutz → Datenschutzoptionen ändern.</li>
+          <li><strong>iOS:</strong> Die App bittet um Erlaubnis für Tracking. Wenn du „App bitten, kein
+            Tracking durchzuführen“ wählst, wird deine Werbe-ID nicht weitergegeben und du siehst nicht
+            personalisierte Werbung. Du kannst das in den iOS-Einstellungen → Datenschutz &amp; Sicherheit →
+            Tracking ändern.</li>
+          <li><strong>Android:</strong> Du kannst deine Werbe-ID in den Geräteeinstellungen zurücksetzen
+            oder löschen (Google → Werbung oder Datenschutz → Werbung).</li>
+        </ul>
+        <p>
+          Nicht personalisierte Werbung basiert weiterhin auf dem Kontext, etwa der App selbst und deinem
+          ungefähren Standort.
+        </p>
+
+        <h2>Benachrichtigungen</h2>
+        <p>
+          Wenn du die Erinnerung an das Tagesrätsel oder an Wörter, die zur Wiederholung warten, einschaltest,
+          plant die App Benachrichtigungen lokal auf deinem Gerät. Dafür werden keine Daten gesendet, und du
+          kannst die Erinnerungen jederzeit in den Einstellungen ausschalten.
+        </p>
+        <p>
+          Wenn du außerdem Neuigkeiten einschaltest (Einstellungen → Benachrichtigungen → „Über Neues
+          informieren“), senden wir gelegentlich Ankündigungen, etwa ein neues Level, über Firebase Cloud
+          Messaging. Dafür registriert die App ein Benachrichtigungs-Token für dein Gerät und tritt der
+          Neuigkeitenliste der Sprache bei, in der du die App nutzt; andere Daten werden nicht verwendet.
+          Neuigkeiten sind ausgeschaltet, bis du sie einschaltest, und beim Ausschalten (oder Löschen deines
+          Kontos) wird die Liste verlassen.
+        </p>
+
+        <h2>Dienstleister und Datenübermittlung</h2>
+        <p>
+          Wir nutzen Google (Firebase und AdMob) und, wenn du die Apple-Anmeldung wählst, Apple als
+          Dienstleister. Sie verarbeiten Daten in unserem Auftrag oder wie in ihren eigenen Richtlinien
+          beschrieben (<a href="https://firebase.google.com/support/privacy">Firebase-Datenschutz</a>,
+          <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>,
+          <a href="https://www.apple.com/legal/privacy/">Datenschutzrichtlinie von Apple</a>). Einige dieser
+          Daten können außerhalb deines Landes verarbeitet werden, auch in den USA, unter den Garantien, die
+          diese Anbieter bieten. Unsere Download-Seite nutzt GoatCounter
+          (<a href="https://www.goatcounter.com/help/privacy">GoatCounter-Datenschutz</a>), wie oben
+          beschrieben. Wir nutzen keine anderen Dienste, die Daten erfassen.
+        </p>
+
+        <h2>Rechtsgrundlage</h2>
+        <p>
+          Konto- und Cloud-Daten verarbeiten wir, um den von dir gewünschten Dienst zu erbringen (Vertrag),
+          Absturzberichte und Nutzungsstatistiken aufgrund unseres berechtigten Interesses an einem
+          funktionierenden und besseren Spiel, und personalisierte Werbung nur mit deiner Einwilligung, wo das
+          Gesetz es verlangt.
+        </p>
+
+        <h2>Speicherdauer</h2>
+        <p>
+          Dein Konto, deine Cloud-Speicherung, Ranglisteneinträge und Wortmeldungen werden aufbewahrt, bis du
+          dein Konto löschst; dabei wirst du auch aus allen Ranglisten entfernt. Nutzungsstatistiken werden
+          höchstens 14 Monate und Absturzberichte 90 Tage aufbewahrt.
+        </p>
+
+        <h2>Zwischenablage</h2>
+        <p>
+          Wenn du auf die Schaltfläche zum Kopieren deines Tagesrätsel-Ergebnisses tippst, wird der Text in
+          die Zwischenablage deines Geräts gelegt. Die App liest deine Zwischenablage nicht.
+        </p>
+
+        <h2>Kinder</h2>
+        <p>
+          Die App richtet sich nicht an Kinder unter 13 Jahren, und wir erfassen wissentlich keine Daten von
+          Kindern.
+        </p>
+
+        <h2>Deine Rechte und Löschen deines Kontos</h2>
+        <p>
+          Du kannst dein Konto und deine Cloud-Speicherung jederzeit in der App löschen (Einstellungen → Konto
+          → Konto löschen) oder per E-Mail; siehe <a href="delete-account.html">Kontolöschung</a>. Nach der
+          DSGVO und dem KVKK (türkisches Datenschutzgesetz) hast du außerdem das Recht auf Auskunft,
+          Berichtigung und eine Kopie deiner Daten sowie auf Widerspruch gegen ihre Verarbeitung; kontaktiere
+          uns dafür. Von Google für Werbung erfasste Daten kannst du mit den oben genannten Optionen und in
+          deinem Google-Konto verwalten.
+        </p>
+
+        <h2>Änderungen dieser Erklärung</h2>
+        <p>
+          Wir können diese Erklärung von Zeit zu Zeit aktualisieren. Die neueste Fassung ist immer auf dieser
+          Seite verfügbar; das Datum der letzten Änderung steht oben.
+        </p>
+
+        <p>Die Regeln für die Nutzung der App stehen in unseren <a href="terms.html">Nutzungsbedingungen</a>.</p>
+
+        <div class="contact">
+          <strong>Kontakt</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="fr" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Politique de confidentialité · Dernière mise à jour : 2 décembre 2026</p>
+        <p><em>Ceci est une traduction. En cas de différence, la version anglaise fait foi.</em></p>
+
+        <p>
+          Cette politique explique comment <strong>Crosslingo</strong> (« l'application »), développée par
+          Spancer Studios, traite tes informations. En bref : tu peux jouer sans t'inscrire ; l'application te
+          crée un compte anonyme pour que ta progression soit sauvegardée dans le cloud, et tu peux lier un
+          compte Google ou Apple pour la retrouver sur d'autres appareils. Nous utilisons Firebase de Google
+          pour les comptes, la sauvegarde dans le cloud, les statistiques d'utilisation et les rapports de
+          plantage, et la version gratuite affiche des publicités diffusées par Google AdMob. Nous ne vendons
+          jamais tes données.
+        </p>
+
+        <h2>Données stockées sur ton appareil</h2>
+        <p>Pour que tu puisses reprendre là où tu t'es arrêté, l'application stocke uniquement sur ton appareil :</p>
+        <ul>
+          <li>Ta progression dans les grilles, tes étoiles et les niveaux non terminés</li>
+          <li>Les mots que tu as trouvés (ton carnet de mots)</li>
+          <li>Les résultats de la grille du jour et ta série</li>
+          <li>Ton solde d'indices</li>
+          <li>Les réglages de l'application (langues, heure du rappel) et ton choix de consentement publicitaire</li>
+        </ul>
+        <p>
+          Tu peux supprimer ces données à tout moment en effaçant les données de l'application ou en la
+          désinstallant. Une partie est aussi conservée dans ta sauvegarde cloud (voir ci-dessous).
+        </p>
+
+        <h2>Compte et connexion (Firebase Authentication)</h2>
+        <p>
+          Quand tu commences à jouer, l'application crée un compte anonyme avec un identifiant utilisateur
+          aléatoire ; il ne contient aucune information personnelle. Dans Réglages → Compte, tu peux lier un
+          compte Google ou Apple. Nous recevons alors de Google ou d'Apple ton adresse e-mail et, si elle est
+          disponible, ton nom (avec « Masquer mon adresse e-mail » d'Apple, nous ne voyons qu'une adresse de
+          relais). Nous les utilisons uniquement pour te connecter et reconnaître ton compte sur un autre
+          appareil.
+        </p>
+
+        <h2>Sauvegarde dans le cloud (Cloud Firestore)</h2>
+        <p>
+          Liée à ton identifiant, l'application sauvegarde dans le cloud : les niveaux terminés et leurs
+          étoiles, ton carnet de mots (les mots trouvés) et tes résultats de la grille du jour (temps et
+          indices utilisés). Tu peux ainsi continuer sur un autre appareil. Les grilles non terminées, ton
+          solde d'indices et tes réglages restent sur ton appareil. La sauvegarde est stockée par Google dans
+          l'Union européenne (région Firebase eur3) et toi seul y as accès.
+        </p>
+
+        <h2>Signalements de mots (Cloud Firestore)</h2>
+        <p>
+          Tu peux signaler une erreur dans un mot en touchant le drapeau à côté et en choisissant une raison
+          (traduction fausse, définition peu claire, faute d'orthographe, autre chose). Le signalement
+          enregistre ton identifiant, le mot et sa définition, ta paire de langues, l'identifiant de la grille,
+          la raison choisie et la version de l'application ; il n'y a pas de texte libre. Nous utilisons les
+          signalements uniquement pour corriger les grilles. Ils sont stockés avec ta sauvegarde (UE, eur3) et
+          aucun autre joueur ne peut les voir.
+        </p>
+
+        <h2>Classement hebdomadaire (Cloud Firestore, Cloud Functions)</h2>
+        <p>
+          Quand tu termines un niveau, la grille du jour ou une autre partie, l'application indique à notre
+          serveur ce que tu as terminé (le type, la langue que tu apprends, le niveau ou le jour, les étoiles
+          ou les mots trouvés), lié à ton identifiant. Le serveur calcule tes points et t'inscrit au classement
+          de la semaine pour la langue que tu apprends. <strong>Les autres joueurs voient ton nom de classement
+          et tes points de la semaine.</strong> Le nom est choisi dans une liste de mots (par exemple « Chouette
+          Rapide 482 ») ; ce n'est jamais ton vrai nom ni ton e-mail, et tu peux le changer dans Réglages →
+          Compte. Seuls les joueurs ayant lié un compte Google ou Apple apparaissent ; d'ici là, tes points
+          sont conservés mais personne d'autre ne les voit. Tu peux te masquer dans Réglages → Jeu →
+          « M'afficher au classement » : tu continues à gagner des points, mais les autres ne te voient plus.
+          Les classements repartent à zéro chaque lundi. Ces données sont stockées avec ta sauvegarde (UE, eur3).
+        </p>
+
+        <h2>Statistiques d'utilisation (Google Analytics for Firebase)</h2>
+        <p>
+          Pour voir comment le jeu est utilisé et l'améliorer, l'application enregistre des événements comme le
+          début et la fin d'une grille, les étoiles gagnées, les indices utilisés, le visionnage d'une
+          publicité récompensée et la fin de la grille du jour, avec un identifiant d'instance de
+          l'application, des informations sur l'appareil et l'application et la localisation approximative
+          déduite de ton adresse IP. Ces statistiques ne sont liées ni à ton compte, ni à ton nom, ni à ton
+          e-mail. Dans l'EEE, au Royaume-Uni et en Suisse, l'application ne collecte aucune statistique
+          d'utilisation.
+        </p>
+
+        <h2>Rapports de plantage (Firebase Crashlytics)</h2>
+        <p>
+          Si l'application plante, un rapport est envoyé avec les détails de l'erreur, le modèle de l'appareil,
+          le système d'exploitation, la version de l'application et un identifiant d'installation. Nous
+          l'utilisons uniquement pour corriger les bugs ; il est conservé 90 jours.
+        </p>
+
+        <h2>Statistiques de la page de téléchargement (GoatCounter)</h2>
+        <p>
+          Notre page de téléchargement (spancerstudios.com/crosslingo.html,
+          spancerstudios.com/get_crosslingo.html), qui t'envoie vers Google Play ou l'App Store, compte les
+          visites avec GoatCounter : la page, la balise de provenance du lien (par exemple
+          <code>?src=instagram</code>), le site d'origine, la largeur de l'écran, le navigateur et le pays
+          approximatif. Elle n'utilise pas de cookies et ne stocke ni adresse IP ni autre identifiant ; une
+          visite ne peut donc pas être reliée à toi. L'application elle-même n'utilise pas GoatCounter.
+        </p>
+
+        <h2>Réglages du jeu et nouvelles grilles</h2>
+        <p>
+          Au démarrage, l'application demande aux serveurs de Google (Firebase Remote Config et Firebase
+          Hosting) les réglages du jeu, comme le nombre d'indices, ainsi que les packs de grilles nouveaux ou
+          mis à jour, et lit l'heure actuelle chez Google pour que les récompenses quotidiennes restent
+          équitables. Ces requêtes contiennent l'adresse IP de ton appareil et, pour Remote Config, un
+          identifiant d'installation Firebase. Nous les utilisons uniquement pour fournir les réglages et les
+          grilles ; nous ne les conservons pas, et Google traite ses éventuels journaux de serveur selon sa
+          propre politique.
+        </p>
+
+        <h2>Publicité (Google AdMob)</h2>
+        <p>
+          L'application affiche des publicités fournies par Google AdMob (Google LLC ; pour les utilisateurs de
+          l'EEE et du Royaume-Uni, Google Ireland Limited) : une bannière sur le menu, la carte et le carnet de
+          mots, de temps en temps une publicité plein écran avant le début d'une grille et, uniquement si tu
+          choisis d'en regarder une, une publicité récompensée pour un indice supplémentaire. Pour afficher et
+          mesurer les publicités et prévenir la fraude, le logiciel publicitaire de Google peut collecter :
+        </p>
+        <ul>
+          <li>L'identifiant publicitaire de ton appareil (identifiant publicitaire Android, ou IDFA d'Apple
+            uniquement si tu autorises le suivi sur iOS)</li>
+          <li>L'adresse IP et la localisation approximative qui en est déduite</li>
+          <li>Des informations sur l'appareil et l'application, comme le modèle, le système d'exploitation, la
+            langue et la version</li>
+          <li>Des données d'interaction et de performance publicitaires, comme les annonces affichées ou touchées</li>
+          <li>Des données de diagnostic du logiciel publicitaire, comme les plantages et les temps de chargement</li>
+        </ul>
+        <p>
+          Ces données sont collectées et traitées par Google, pas par nous. Voir
+          <a href="https://policies.google.com/technologies/partner-sites">Comment Google utilise les
+          informations des applications qui utilisent ses services</a> et les
+          <a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>.
+        </p>
+
+        <h2>Tes choix publicitaires</h2>
+        <ul>
+          <li><strong>Consentement (EEE, Royaume-Uni, Suisse) :</strong> au premier lancement, le formulaire de
+            consentement de Google demande si les publicités peuvent être personnalisées. Tu peux modifier ton
+            choix à tout moment dans l'application sous Réglages → Confidentialité des pubs → Options de
+            confidentialité.</li>
+          <li><strong>iOS :</strong> l'application demande l'autorisation de suivi. Si tu choisis « Demander à
+            l'app de ne pas me suivre », ton identifiant publicitaire n'est pas partagé et tu vois des
+            publicités non personnalisées. Tu peux changer cela dans Réglages iOS → Confidentialité et sécurité
+            → Suivi.</li>
+          <li><strong>Android :</strong> tu peux réinitialiser ou supprimer ton identifiant publicitaire dans
+            les paramètres de l'appareil (Google → Annonces, ou Confidentialité → Annonces).</li>
+        </ul>
+        <p>
+          Les publicités non personnalisées restent basées sur le contexte, comme l'application elle-même et ta
+          localisation approximative.
+        </p>
+
+        <h2>Notifications</h2>
+        <p>
+          Si tu actives le rappel de la grille du jour ou le rappel des mots à réviser, l'application programme
+          les notifications localement sur ton appareil. Aucune donnée n'est envoyée pour cela, et tu peux
+          désactiver les rappels à tout moment dans les Réglages.
+        </p>
+        <p>
+          Si tu actives aussi les nouveautés (Réglages → Notifications → « Me prévenir des nouveautés »), nous
+          envoyons de temps en temps des annonces, comme un nouveau niveau, via Firebase Cloud Messaging. Pour
+          cela, l'application enregistre un jeton de notification pour ton appareil et rejoint la liste des
+          nouveautés de la langue dans laquelle tu utilises l'application ; aucune autre donnée n'est utilisée.
+          Les nouveautés sont désactivées tant que tu ne les actives pas, et les désactiver (ou supprimer ton
+          compte) fait quitter la liste.
+        </p>
+
+        <h2>Prestataires et transferts de données</h2>
+        <p>
+          Nous faisons appel à Google (Firebase et AdMob) et, si tu choisis la connexion Apple, à Apple comme
+          prestataires. Ils traitent les données pour notre compte ou comme décrit dans leurs propres politiques
+          (<a href="https://firebase.google.com/support/privacy">Confidentialité Firebase</a>,
+          <a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>,
+          <a href="https://www.apple.com/legal/privacy/">Politique de confidentialité d'Apple</a>). Certaines
+          données peuvent être traitées hors de ton pays, y compris aux États-Unis, avec les garanties offertes
+          par ces prestataires. Notre page de téléchargement utilise GoatCounter
+          (<a href="https://www.goatcounter.com/help/privacy">Confidentialité GoatCounter</a>), comme décrit
+          ci-dessus. Nous n'utilisons aucun autre service qui collecte des données.
+        </p>
+
+        <h2>Base légale</h2>
+        <p>
+          Nous traitons les données de compte et de sauvegarde pour fournir le service que tu demandes
+          (contrat), les rapports de plantage et les statistiques d'utilisation sur la base de notre intérêt
+          légitime à un jeu qui fonctionne et s'améliore, et les publicités personnalisées uniquement avec ton
+          consentement lorsque la loi l'exige.
+        </p>
+
+        <h2>Durée de conservation</h2>
+        <p>
+          Ton compte, ta sauvegarde, tes entrées de classement et tes signalements de mots sont conservés
+          jusqu'à la suppression de ton compte ; la suppression te retire aussi de tous les classements. Les
+          statistiques d'utilisation sont conservées au maximum 14 mois et les rapports de plantage 90 jours.
+        </p>
+
+        <h2>Presse-papiers</h2>
+        <p>
+          Quand tu touches le bouton pour copier ton résultat de la grille du jour, le texte est placé dans le
+          presse-papiers de ton appareil. L'application ne lit pas ton presse-papiers.
+        </p>
+
+        <h2>Enfants</h2>
+        <p>
+          L'application ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons sciemment aucune
+          information sur des enfants.
+        </p>
+
+        <h2>Tes droits et la suppression de ton compte</h2>
+        <p>
+          Tu peux supprimer ton compte et ta sauvegarde à tout moment dans l'application (Réglages → Compte →
+          Supprimer le compte) ou par e-mail ; voir <a href="delete-account.html">Suppression du compte</a>.
+          Selon le RGPD et la KVKK (loi turque sur la protection des données personnelles), tu as aussi le droit
+          d'accéder à tes données, de les rectifier, d'en recevoir une copie et de t'opposer à leur traitement ;
+          contacte-nous pour cela. Les données collectées par Google pour la publicité peuvent être gérées avec
+          les choix ci-dessus et dans ton compte Google.
+        </p>
+
+        <h2>Modifications de cette politique</h2>
+        <p>
+          Nous pouvons mettre à jour cette politique de temps en temps. La dernière version est toujours
+          disponible sur cette page, avec la date de la dernière mise à jour en haut.
+        </p>
+
+        <p>Les règles d'utilisation de l'application figurent dans nos <a href="terms.html">Conditions d'utilisation</a>.</p>
+
+        <div class="contact">
+          <strong>Contact</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="es" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Política de privacidad · Última actualización: 2 de diciembre de 2026</p>
+        <p><em>Esta es una traducción. En caso de diferencia, prevalece la versión en inglés.</em></p>
+
+        <p>
+          Esta política explica cómo <strong>Crosslingo</strong> («la app»), desarrollada por Spancer Studios,
+          trata tu información. En resumen: puedes jugar sin registrarte; la app te crea una cuenta anónima para
+          guardar tu progreso en la nube, y puedes vincular una cuenta de Google o Apple para conservarlo en
+          otros dispositivos. Usamos Firebase de Google para las cuentas, el guardado en la nube, las
+          estadísticas de uso y los informes de fallos, y la versión gratuita muestra anuncios de Google AdMob.
+          Nunca vendemos tus datos.
+        </p>
+
+        <h2>Datos guardados en tu dispositivo</h2>
+        <p>Para que puedas seguir donde lo dejaste, la app guarda solo en tu dispositivo:</p>
+        <ul>
+          <li>Tu progreso en los crucigramas, estrellas y niveles sin terminar</li>
+          <li>Las palabras que has resuelto (tu cuaderno de palabras)</li>
+          <li>Los resultados del crucigrama diario y tu racha</li>
+          <li>Tu saldo de pistas</li>
+          <li>Los ajustes de la app (idiomas, hora del recordatorio) y tu elección de consentimiento de anuncios</li>
+        </ul>
+        <p>
+          Puedes borrar estos datos en cualquier momento borrando los datos de la app o desinstalándola. Parte
+          de ellos también se guarda en tu copia en la nube (ver abajo).
+        </p>
+
+        <h2>Cuenta e inicio de sesión (Firebase Authentication)</h2>
+        <p>
+          Cuando empiezas a jugar, la app crea una cuenta anónima con un ID de usuario aleatorio; no contiene
+          información personal. En Ajustes → Cuenta puedes vincular una cuenta de Google o Apple. Entonces
+          recibimos de Google o Apple tu correo electrónico y, si está disponible, tu nombre (con «Ocultar mi
+          correo» de Apple solo vemos una dirección de reenvío). Los usamos solo para iniciar tu sesión y
+          reconocer tu cuenta en otro dispositivo.
+        </p>
+
+        <h2>Guardado en la nube (Cloud Firestore)</h2>
+        <p>
+          Vinculado a tu ID de usuario, la app guarda en la nube: los niveles terminados y sus estrellas, tu
+          cuaderno de palabras (las palabras resueltas) y tus resultados del crucigrama diario (tiempo y pistas
+          usadas). Así puedes seguir en otro dispositivo. Los crucigramas sin terminar, tu saldo de pistas y tus
+          ajustes se quedan en tu dispositivo. Google almacena la copia en la Unión Europea (región de Firebase
+          eur3) y solo tú puedes acceder a ella.
+        </p>
+
+        <h2>Avisos de palabras (Cloud Firestore)</h2>
+        <p>
+          Puedes avisar de un error en una palabra tocando la bandera junto a ella y eligiendo un motivo
+          (traducción incorrecta, pista poco clara, falta de ortografía, otra cosa). El aviso guarda tu ID de
+          usuario, la palabra y su pista, tu par de idiomas, el ID del crucigrama, el motivo elegido y la versión
+          de la app; no hay texto libre. Usamos los avisos solo para corregir los crucigramas. Se guardan con tu
+          copia en la nube (UE, eur3) y ningún otro jugador puede verlos.
+        </p>
+
+        <h2>Clasificación semanal (Cloud Firestore, Cloud Functions)</h2>
+        <p>
+          Cuando terminas un nivel, el crucigrama diario u otra ronda, la app comunica a nuestro servidor qué has
+          terminado (el tipo, el idioma que aprendes, el nivel o el día, estrellas o palabras resueltas),
+          vinculado a tu ID de usuario. El servidor calcula tus puntos y te incluye en la clasificación de esa
+          semana para el idioma que aprendes. <strong>Otros jugadores ven tu nombre en la clasificación y tus
+          puntos semanales.</strong> El nombre se elige de una lista de palabras (por ejemplo «Águila Curiosa
+          482»); nunca es tu nombre real ni tu correo, y puedes cambiarlo en Ajustes → Cuenta. Solo aparecen los
+          jugadores que han vinculado una cuenta de Google o Apple; hasta entonces tus puntos se guardan, pero
+          nadie más los ve. Puedes ocultarte en Ajustes → Juego → «Mostrarme en la clasificación»: sigues
+          sumando puntos, pero los demás ya no te ven. Las clasificaciones empiezan de nuevo cada lunes. Estos
+          datos se guardan con tu copia en la nube (UE, eur3).
+        </p>
+
+        <h2>Estadísticas de uso (Google Analytics for Firebase)</h2>
+        <p>
+          Para ver cómo se juega y mejorar el juego, la app registra eventos como empezar y terminar un
+          crucigrama, las estrellas obtenidas, las pistas usadas, ver un anuncio con recompensa y terminar el
+          crucigrama diario, junto con un ID de instancia de la app, información del dispositivo y de la app y la
+          ubicación aproximada obtenida de tu dirección IP. Estas estadísticas no están vinculadas a tu cuenta,
+          tu nombre ni tu correo. En el EEE, el Reino Unido y Suiza la app no recoge ninguna estadística de uso.
+        </p>
+
+        <h2>Informes de fallos (Firebase Crashlytics)</h2>
+        <p>
+          Si la app falla, se envía un informe con los detalles del error, el modelo del dispositivo, el sistema
+          operativo, la versión de la app y un ID de instalación. Lo usamos solo para corregir errores; se
+          conserva 90 días.
+        </p>
+
+        <h2>Estadísticas de la página de descarga (GoatCounter)</h2>
+        <p>
+          Nuestra página de descarga (spancerstudios.com/crosslingo.html,
+          spancerstudios.com/get_crosslingo.html), que te lleva a Google Play o al App Store, cuenta las visitas
+          con GoatCounter: la página, la etiqueta de origen del enlace (por ejemplo <code>?src=instagram</code>),
+          el sitio de procedencia, el ancho de pantalla, el navegador y el país aproximado. No usa cookies ni
+          guarda la dirección IP ni ningún otro identificador, así que una visita no puede vincularse contigo. La
+          app en sí no usa GoatCounter.
+        </p>
+
+        <h2>Ajustes del juego y nuevos crucigramas</h2>
+        <p>
+          Al iniciarse, la app pide a los servidores de Google (Firebase Remote Config y Firebase Hosting) los
+          ajustes del juego, como cuántas pistas recibes, y los paquetes de crucigramas nuevos o actualizados, y
+          lee la hora actual de Google para que las recompensas diarias sean justas. Estas solicitudes llevan la
+          dirección IP de tu dispositivo y, en Remote Config, un ID de instalación de Firebase. Las usamos solo
+          para entregar los ajustes y los crucigramas; no las guardamos, y Google trata sus posibles registros de
+          servidor según su propia política.
+        </p>
+
+        <h2>Publicidad (Google AdMob)</h2>
+        <p>
+          La app muestra anuncios de Google AdMob (Google LLC; para usuarios del EEE y el Reino Unido, Google
+          Ireland Limited): un banner en el menú, el mapa y el cuaderno de palabras, de vez en cuando un anuncio
+          a pantalla completa antes de empezar un crucigrama y, solo si decides ver uno, un anuncio con
+          recompensa a cambio de una pista extra. Para mostrar y medir los anuncios y evitar el fraude, el
+          software publicitario de Google en la app puede recoger:
+        </p>
+        <ul>
+          <li>El identificador publicitario de tu dispositivo (ID de publicidad de Android, o el IDFA de Apple
+            solo si permites el rastreo en iOS)</li>
+          <li>La dirección IP y la ubicación aproximada obtenida de ella</li>
+          <li>Información del dispositivo y de la app, como el modelo, el sistema operativo, el idioma y la versión</li>
+          <li>Datos de interacción y rendimiento de los anuncios, como qué anuncios se mostraron o tocaron</li>
+          <li>Datos de diagnóstico del software publicitario, como fallos y tiempos de carga</li>
+        </ul>
+        <p>
+          Estos datos los recoge y trata Google, no nosotros. Consulta
+          <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google la información de las
+          aplicaciones que utilizan sus servicios</a> y la
+          <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.
+        </p>
+
+        <h2>Tus opciones de publicidad</h2>
+        <ul>
+          <li><strong>Consentimiento (EEE, Reino Unido, Suiza):</strong> en el primer inicio, el formulario de
+            consentimiento de Google pregunta si los anuncios pueden personalizarse. Puedes cambiar tu elección
+            en cualquier momento en la app, en Ajustes → Privacidad de los anuncios → Opciones de privacidad.</li>
+          <li><strong>iOS:</strong> la app pide permiso para rastrear. Si eliges «Pedir a la app que no me
+            rastree», tu identificador publicitario no se comparte y ves anuncios no personalizados. Puedes
+            cambiarlo en Ajustes de iOS → Privacidad y seguridad → Rastreo.</li>
+          <li><strong>Android:</strong> puedes restablecer o eliminar tu ID de publicidad en los ajustes del
+            dispositivo (Google → Anuncios, o Privacidad → Anuncios).</li>
+        </ul>
+        <p>
+          Los anuncios no personalizados siguen basándose en el contexto, como la propia app y tu ubicación
+          aproximada.
+        </p>
+
+        <h2>Notificaciones</h2>
+        <p>
+          Si activas el recordatorio del crucigrama diario o el de palabras pendientes de repaso, la app programa
+          las notificaciones localmente en tu dispositivo. No se envía ningún dato para ello, y puedes desactivar
+          los recordatorios en Ajustes cuando quieras.
+        </p>
+        <p>
+          Si además activas las novedades (Ajustes → Notificaciones → «Avisarme de las novedades»), te enviamos de
+          vez en cuando anuncios, como un nivel nuevo, mediante Firebase Cloud Messaging. Para ello la app
+          registra un token de notificación de tu dispositivo y se une a la lista de novedades del idioma en que
+          usas la app; no se usa ningún otro dato. Las novedades están desactivadas hasta que las activas, y al
+          desactivarlas (o eliminar tu cuenta) se abandona la lista.
+        </p>
+
+        <h2>Proveedores de servicios y transferencias de datos</h2>
+        <p>
+          Usamos a Google (Firebase y AdMob) y, si eliges iniciar sesión con Apple, a Apple como proveedores de
+          servicios. Tratan los datos en nuestro nombre o según sus propias políticas
+          (<a href="https://firebase.google.com/support/privacy">Privacidad de Firebase</a>,
+          <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>,
+          <a href="https://www.apple.com/legal/privacy/">Política de privacidad de Apple</a>). Algunos datos
+          pueden tratarse fuera de tu país, incluidos los Estados Unidos, con las garantías que ofrecen estos
+          proveedores. Nuestra página de descarga usa GoatCounter
+          (<a href="https://www.goatcounter.com/help/privacy">Privacidad de GoatCounter</a>), como se describe
+          arriba. No usamos ningún otro servicio que recoja datos.
+        </p>
+
+        <h2>Base jurídica</h2>
+        <p>
+          Tratamos los datos de la cuenta y de la copia en la nube para prestar el servicio que pides (contrato),
+          los informes de fallos y las estadísticas de uso por nuestro interés legítimo en un juego que funcione y
+          mejore, y los anuncios personalizados solo con tu consentimiento cuando la ley lo exige.
+        </p>
+
+        <h2>Conservación de datos</h2>
+        <p>
+          Tu cuenta, tu copia en la nube, tus entradas en la clasificación y tus avisos de palabras se conservan
+          hasta que elimines tu cuenta; al eliminarla también desapareces de todas las clasificaciones. Las
+          estadísticas de uso se conservan como máximo 14 meses y los informes de fallos 90 días.
+        </p>
+
+        <h2>Portapapeles</h2>
+        <p>
+          Cuando tocas el botón para copiar tu resultado del crucigrama diario, el texto se coloca en el
+          portapapeles de tu dispositivo. La app no lee tu portapapeles.
+        </p>
+
+        <h2>Menores</h2>
+        <p>
+          La app no está dirigida a menores de 13 años y no recogemos a sabiendas información de menores.
+        </p>
+
+        <h2>Tus derechos y la eliminación de tu cuenta</h2>
+        <p>
+          Puedes eliminar tu cuenta y tu copia en la nube en cualquier momento en la app (Ajustes → Cuenta →
+          Eliminar cuenta) o por correo electrónico; consulta <a href="delete-account.html">Eliminación de la
+          cuenta</a>. Según el RGPD y la KVKK (ley turca de protección de datos personales), también tienes
+          derecho a acceder a tus datos, rectificarlos, recibir una copia y oponerte a su tratamiento;
+          contáctanos para ello. Los datos que Google recoge para anuncios pueden gestionarse con las opciones
+          anteriores y en tu cuenta de Google.
+        </p>
+
+        <h2>Cambios en esta política</h2>
+        <p>
+          Podemos actualizar esta política de vez en cuando. La versión más reciente está siempre en esta
+          página, con la fecha de la última actualización arriba.
+        </p>
+
+        <p>Las normas de uso de la app están en nuestras <a href="terms.html">Condiciones de uso</a>.</p>
+
+        <div class="contact">
+          <strong>Contacto</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
+      <section id="it" class="lang">
+        <h1>Crosslingo</h1>
+        <p class="subtitle">Informativa sulla privacy · Ultimo aggiornamento: 2 dicembre 2026</p>
+        <p><em>Questa è una traduzione. In caso di differenze, prevale la versione inglese.</em></p>
+
+        <p>
+          Questa informativa spiega come <strong>Crosslingo</strong> («l'app»), sviluppata da Spancer Studios,
+          tratta le tue informazioni. In breve: puoi giocare senza registrarti; l'app crea per te un account
+          anonimo per salvare i tuoi progressi nel cloud, e puoi collegare un account Google o Apple per
+          ritrovarli su altri dispositivi. Usiamo Firebase di Google per account, salvataggio nel cloud,
+          statistiche di utilizzo e rapporti sugli arresti anomali, e la versione gratuita mostra annunci di
+          Google AdMob. Non vendiamo mai i tuoi dati.
+        </p>
+
+        <h2>Dati salvati sul tuo dispositivo</h2>
+        <p>Per farti riprendere da dove avevi lasciato, l'app salva solo sul tuo dispositivo:</p>
+        <ul>
+          <li>I progressi nei cruciverba, le stelle e i livelli non finiti</li>
+          <li>Le parole che hai risolto (il tuo quaderno di parole)</li>
+          <li>I risultati del cruciverba del giorno e la tua serie</li>
+          <li>Il tuo saldo di suggerimenti</li>
+          <li>Le impostazioni dell'app (lingue, ora del promemoria) e la tua scelta sul consenso agli annunci</li>
+        </ul>
+        <p>
+          Puoi eliminare questi dati in qualsiasi momento cancellando i dati dell'app o disinstallandola. Una
+          parte è conservata anche nel tuo salvataggio nel cloud (vedi sotto).
+        </p>
+
+        <h2>Account e accesso (Firebase Authentication)</h2>
+        <p>
+          Quando inizi a giocare, l'app crea un account anonimo con un ID utente casuale; non contiene
+          informazioni personali. In Impostazioni → Account puoi collegare un account Google o Apple. Allora
+          riceviamo da Google o Apple il tuo indirizzo email e, se disponibile, il tuo nome (con «Nascondi la mia
+          email» di Apple vediamo solo un indirizzo di inoltro). Li usiamo solo per farti accedere e riconoscere
+          il tuo account su un altro dispositivo.
+        </p>
+
+        <h2>Salvataggio nel cloud (Cloud Firestore)</h2>
+        <p>
+          Collegato al tuo ID utente, l'app salva nel cloud: i livelli completati e le loro stelle, il tuo
+          quaderno di parole (le parole risolte) e i risultati del cruciverba del giorno (tempo e suggerimenti
+          usati). Così puoi continuare su un altro dispositivo. I cruciverba non finiti, il saldo di suggerimenti
+          e le impostazioni restano sul tuo dispositivo. Il salvataggio è conservato da Google nell'Unione
+          europea (regione Firebase eur3) e solo tu puoi accedervi.
+        </p>
+
+        <h2>Segnalazioni di parole (Cloud Firestore)</h2>
+        <p>
+          Puoi segnalare un errore in una parola toccando la bandierina accanto e scegliendo un motivo
+          (traduzione sbagliata, definizione poco chiara, errore di ortografia, altro). La segnalazione salva il
+          tuo ID utente, la parola e la sua definizione, la tua coppia di lingue, l'ID del cruciverba, il motivo
+          scelto e la versione dell'app; non c'è testo libero. Usiamo le segnalazioni solo per correggere i
+          cruciverba. Sono conservate con il tuo salvataggio (UE, eur3) e nessun altro giocatore può vederle.
+        </p>
+
+        <h2>Classifica settimanale (Cloud Firestore, Cloud Functions)</h2>
+        <p>
+          Quando finisci un livello, il cruciverba del giorno o un'altra partita, l'app comunica al nostro server
+          cosa hai finito (il tipo, la lingua che stai imparando, il livello o il giorno, stelle o parole
+          risolte), collegato al tuo ID utente. Il server calcola i tuoi punti e ti inserisce nella classifica di
+          quella settimana per la lingua che stai imparando. <strong>Gli altri giocatori vedono il tuo nome in
+          classifica e i tuoi punti settimanali.</strong> Il nome è scelto da un elenco di parole (per esempio
+          «Gufo Veloce 482»); non è mai il tuo vero nome né la tua email, e puoi cambiarlo in Impostazioni →
+          Account. Compaiono solo i giocatori che hanno collegato un account Google o Apple; fino ad allora i tuoi
+          punti vengono conservati, ma nessun altro li vede. Puoi nasconderti in Impostazioni → Gioco →
+          «Mostrami in classifica»: continui ad accumulare punti, ma gli altri non ti vedono più. Le classifiche
+          ripartono ogni lunedì. Questi dati sono conservati con il tuo salvataggio (UE, eur3).
+        </p>
+
+        <h2>Statistiche di utilizzo (Google Analytics for Firebase)</h2>
+        <p>
+          Per capire come si gioca e migliorare il gioco, l'app registra eventi come l'inizio e la fine di un
+          cruciverba, le stelle ottenute, i suggerimenti usati, la visione di un annuncio con premio e il
+          completamento del cruciverba del giorno, insieme a un ID istanza dell'app, informazioni sul dispositivo
+          e sull'app e la posizione approssimativa ricavata dal tuo indirizzo IP. Queste statistiche non sono
+          collegate al tuo account, al tuo nome o alla tua email. Nel SEE, nel Regno Unito e in Svizzera l'app non
+          raccoglie alcuna statistica di utilizzo.
+        </p>
+
+        <h2>Rapporti sugli arresti anomali (Firebase Crashlytics)</h2>
+        <p>
+          Se l'app si arresta in modo anomalo, viene inviato un rapporto con i dettagli dell'errore, il modello
+          del dispositivo, il sistema operativo, la versione dell'app e un ID di installazione. Lo usiamo solo per
+          correggere i bug; viene conservato per 90 giorni.
+        </p>
+
+        <h2>Statistiche della pagina di download (GoatCounter)</h2>
+        <p>
+          La nostra pagina di download (spancerstudios.com/crosslingo.html,
+          spancerstudios.com/get_crosslingo.html), che ti porta a Google Play o all'App Store, conta le visite
+          con GoatCounter: la pagina, il tag di provenienza del link (per esempio <code>?src=instagram</code>),
+          il sito di provenienza, la larghezza dello schermo, il browser e il paese approssimativo. Non usa
+          cookie e non salva l'indirizzo IP né altri identificatori, quindi una visita non può essere collegata
+          a te. L'app stessa non usa GoatCounter.
+        </p>
+
+        <h2>Impostazioni di gioco e nuovi cruciverba</h2>
+        <p>
+          All'avvio l'app chiede ai server di Google (Firebase Remote Config e Firebase Hosting) le impostazioni
+          di gioco, come quanti suggerimenti ricevi, e i pacchetti di cruciverba nuovi o aggiornati, e legge l'ora
+          attuale da Google perché i premi giornalieri siano equi. Queste richieste contengono l'indirizzo IP del
+          tuo dispositivo e, per Remote Config, un ID di installazione Firebase. Le usiamo solo per fornire
+          impostazioni e cruciverba; non le conserviamo, e Google tratta gli eventuali log dei server secondo la
+          propria informativa.
+        </p>
+
+        <h2>Pubblicità (Google AdMob)</h2>
+        <p>
+          L'app mostra annunci forniti da Google AdMob (Google LLC; per gli utenti del SEE e del Regno Unito,
+          Google Ireland Limited): un banner nel menu, nella mappa e nel quaderno di parole, ogni tanto un
+          annuncio a schermo intero prima dell'inizio di un cruciverba e, solo se scegli di guardarne uno, un
+          annuncio con premio per un suggerimento in più. Per mostrare e misurare gli annunci e prevenire le
+          frodi, il software pubblicitario di Google nell'app può raccogliere:
+        </p>
+        <ul>
+          <li>L'identificatore pubblicitario del dispositivo (ID pubblicità Android, o l'IDFA di Apple solo se
+            consenti il tracciamento su iOS)</li>
+          <li>L'indirizzo IP e la posizione approssimativa ricavata da esso</li>
+          <li>Informazioni sul dispositivo e sull'app, come modello, sistema operativo, lingua e versione</li>
+          <li>Dati di interazione e rendimento degli annunci, come quali annunci sono stati mostrati o toccati</li>
+          <li>Dati diagnostici del software pubblicitario, come arresti anomali e tempi di caricamento</li>
+        </ul>
+        <p>
+          Questi dati sono raccolti e trattati da Google, non da noi. Vedi
+          <a href="https://policies.google.com/technologies/partner-sites">Come Google utilizza le informazioni
+          delle app che utilizzano i suoi servizi</a> e le
+          <a href="https://policies.google.com/privacy">Norme sulla privacy di Google</a>.
+        </p>
+
+        <h2>Le tue scelte sugli annunci</h2>
+        <ul>
+          <li><strong>Consenso (SEE, Regno Unito, Svizzera):</strong> al primo avvio il modulo di consenso di
+            Google chiede se gli annunci possono essere personalizzati. Puoi cambiare la tua scelta in qualsiasi
+            momento nell'app, in Impostazioni → Privacy degli annunci → Opzioni sulla privacy.</li>
+          <li><strong>iOS:</strong> l'app chiede il permesso di tracciamento. Se scegli «Chiedi all'app di non
+            tracciare», il tuo identificatore pubblicitario non viene condiviso e vedi annunci non personalizzati.
+            Puoi cambiarlo in Impostazioni iOS → Privacy e sicurezza → Tracciamento.</li>
+          <li><strong>Android:</strong> puoi reimpostare o eliminare il tuo ID pubblicità nelle impostazioni del
+            dispositivo (Google → Annunci, oppure Privacy → Annunci).</li>
+        </ul>
+        <p>
+          Gli annunci non personalizzati si basano comunque sul contesto, come l'app stessa e la tua posizione
+          approssimativa.
+        </p>
+
+        <h2>Notifiche</h2>
+        <p>
+          Se attivi il promemoria del cruciverba del giorno o quello delle parole da ripassare, l'app programma le
+          notifiche localmente sul tuo dispositivo. Per questo non viene inviato alcun dato, e puoi disattivare i
+          promemoria nelle Impostazioni in qualsiasi momento.
+        </p>
+        <p>
+          Se attivi anche le novità (Impostazioni → Notifiche → «Avvisami delle novità»), ti inviamo ogni tanto
+          degli annunci, come un nuovo livello, tramite Firebase Cloud Messaging. Per questo l'app registra un
+          token di notifica per il tuo dispositivo e si iscrive all'elenco delle novità della lingua in cui usi
+          l'app; non vengono usati altri dati. Le novità sono disattivate finché non le attivi, e disattivarle (o
+          eliminare l'account) fa uscire dall'elenco.
+        </p>
+
+        <h2>Fornitori di servizi e trasferimenti di dati</h2>
+        <p>
+          Ci avvaliamo di Google (Firebase e AdMob) e, se scegli l'accesso con Apple, di Apple come fornitori di
+          servizi. Trattano i dati per nostro conto o come descritto nelle loro informative
+          (<a href="https://firebase.google.com/support/privacy">Privacy di Firebase</a>,
+          <a href="https://policies.google.com/privacy">Norme sulla privacy di Google</a>,
+          <a href="https://www.apple.com/legal/privacy/">Informativa sulla privacy di Apple</a>). Alcuni dati
+          possono essere trattati fuori dal tuo paese, anche negli Stati Uniti, con le garanzie offerte da questi
+          fornitori. La nostra pagina di download usa GoatCounter
+          (<a href="https://www.goatcounter.com/help/privacy">Privacy di GoatCounter</a>), come descritto sopra.
+          Non usiamo nessun altro servizio che raccolga dati.
+        </p>
+
+        <h2>Base giuridica</h2>
+        <p>
+          Trattiamo i dati dell'account e del salvataggio per fornire il servizio che richiedi (contratto), i
+          rapporti sugli arresti anomali e le statistiche di utilizzo sulla base del nostro legittimo interesse a
+          un gioco funzionante e migliore, e gli annunci personalizzati solo con il tuo consenso quando la legge
+          lo richiede.
+        </p>
+
+        <h2>Conservazione dei dati</h2>
+        <p>
+          Il tuo account, il salvataggio nel cloud, le voci in classifica e le segnalazioni di parole sono
+          conservati finché non elimini l'account; eliminandolo vieni rimosso anche da tutte le classifiche. Le
+          statistiche di utilizzo sono conservate al massimo 14 mesi e i rapporti sugli arresti anomali 90 giorni.
+        </p>
+
+        <h2>Appunti</h2>
+        <p>
+          Quando tocchi il pulsante per copiare il risultato del cruciverba del giorno, il testo viene messo negli
+          appunti del dispositivo. L'app non legge i tuoi appunti.
+        </p>
+
+        <h2>Minori</h2>
+        <p>
+          L'app non è rivolta ai minori di 13 anni e non raccogliamo consapevolmente informazioni sui minori.
+        </p>
+
+        <h2>I tuoi diritti ed eliminazione dell'account</h2>
+        <p>
+          Puoi eliminare il tuo account e il salvataggio nel cloud in qualsiasi momento nell'app (Impostazioni →
+          Account → Elimina account) o via email; vedi <a href="delete-account.html">Eliminazione dell'account</a>.
+          Ai sensi del GDPR e della KVKK (legge turca sulla protezione dei dati personali) hai anche il diritto di
+          accedere ai tuoi dati, rettificarli, riceverne una copia e opporti al loro trattamento; contattaci per
+          esercitarli. I dati raccolti da Google per la pubblicità si possono gestire con le scelte sopra e nel
+          tuo account Google.
+        </p>
+
+        <h2>Modifiche a questa informativa</h2>
+        <p>
+          Possiamo aggiornare questa informativa di tanto in tanto. L'ultima versione è sempre disponibile su
+          questa pagina, con la data dell'ultimo aggiornamento in alto.
+        </p>
+
+        <p>Le regole per l'uso dell'app sono nelle nostre <a href="terms.html">Condizioni d'uso</a>.</p>
+
+        <div class="contact">
+          <strong>Contatti</strong><br><br>
+          <a href="mailto:info@spancerstudios.com">info@spancerstudios.com</a>
+        </div>
+      </section>
+
     </div>
 
     <footer id="page-footer">
@@ -635,57 +1523,53 @@
 
   <script>
     const pageTitles = {
-      en: "Crosslingo - Privacy Policy",
-      tr: "Crosslingo - Gizlilik Politikası"
+      "en": "Crosslingo - Privacy Policy",
+      "tr": "Crosslingo - Gizlilik Politikası",
+      "de": "Crosslingo - Datenschutzerklärung",
+      "fr": "Crosslingo - Politique de confidentialité",
+      "es": "Crosslingo - Política de privacidad",
+      "it": "Crosslingo - Informativa sulla privacy"
     };
-
     const pageFooters = {
-      en: "© 2026 Spancer Studios. All rights reserved.",
-      tr: "© 2026 Spancer Studios. Tüm hakları saklıdır."
+      "en": "© 2026 Spancer Studios. All rights reserved.",
+      "tr": "© 2026 Spancer Studios. Tüm hakları saklıdır.",
+      "de": "© 2026 Spancer Studios. Alle Rechte vorbehalten.",
+      "fr": "© 2026 Spancer Studios. Tous droits réservés.",
+      "es": "© 2026 Spancer Studios. Todos los derechos reservados.",
+      "it": "© 2026 Spancer Studios. Tutti i diritti riservati."
     };
+    const pageLabels = {"en": "Language", "tr": "Dil", "de": "Sprache", "fr": "Langue", "es": "Idioma", "it": "Lingua"};
 
-    const pageButtons = document.querySelectorAll(".language-button");
     const pageSections = document.querySelectorAll(".lang");
-    const pageSwitcher = document.querySelector(".language-switcher");
+    const pageSelect = document.getElementById("language-select");
     const pageFooter = document.getElementById("page-footer");
 
     function changePageLanguage(language) {
-      const selectedLanguage = language === "tr" ? "tr" : "en";
-
+      const selectedLanguage = pageTitles[language] ? language : "en";
       pageSections.forEach((section) => {
         section.classList.toggle("active", section.id === selectedLanguage);
       });
-
-      pageButtons.forEach((button) => {
-        const isActive = button.dataset.language === selectedLanguage;
-        button.classList.toggle("active", isActive);
-        button.setAttribute("aria-pressed", String(isActive));
-      });
-
+      pageSelect.value = selectedLanguage;
+      pageSelect.setAttribute("aria-label", pageLabels[selectedLanguage]);
       document.documentElement.lang = selectedLanguage;
       document.title = pageTitles[selectedLanguage];
       pageFooter.textContent = pageFooters[selectedLanguage];
-      pageSwitcher.setAttribute(
-        "aria-label",
-        selectedLanguage === "tr" ? "Dil seçimi" : "Language selection"
-      );
-
       try {
         localStorage.setItem("cengel-page-language", selectedLanguage);
       } catch (e) {}
     }
 
-    pageButtons.forEach((button) => {
-      button.addEventListener("click", () => changePageLanguage(button.dataset.language));
-    });
+    pageSelect.addEventListener("change", () => changePageLanguage(pageSelect.value));
 
     let savedPageLanguage = null;
     try {
       savedPageLanguage = localStorage.getItem("cengel-page-language");
     } catch (e) {}
-    const browserPageLanguage = navigator.language.toLowerCase().startsWith("tr") ? "tr" : "en";
+    const browserPageLanguage = (navigator.languages || [navigator.language])
+      .map((l) => l.toLowerCase().slice(0, 2))
+      .find((l) => pageTitles[l]);
 
-    changePageLanguage(savedPageLanguage || browserPageLanguage);
+    changePageLanguage(savedPageLanguage || browserPageLanguage || "en");
   </script>
 
 </body>
